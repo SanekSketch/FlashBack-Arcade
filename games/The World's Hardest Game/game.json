@@ -1,0 +1,12 @@
+{
+  "title": "The World's Hardest Game",
+  "year": 2008,
+  "genre": "Аркада",
+  "author": "Stephen Critoph",
+  "description": "Красный квадрат, синие шары и очень честное название.",
+  "icon": "🟥",
+  "colors": [
+    "#e53935",
+    "#263238"
+  ]
+}

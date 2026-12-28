@@ -1,0 +1,12 @@
+{
+  "title": "Bloxorz",
+  "year": 2007,
+  "genre": "Головоломка",
+  "author": "Damien Clarke",
+  "description": "Катайте блок по платформе и закатите его в люк, не уронив в пропасть.",
+  "icon": "🧊",
+  "colors": [
+    "#ab47bc",
+    "#6a1b9a"
+  ]
+}

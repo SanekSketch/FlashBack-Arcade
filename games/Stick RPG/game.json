@@ -1,0 +1,12 @@
+{
+  "title": "Stick RPG",
+  "year": 2003,
+  "genre": "RPG",
+  "author": "XGen Studios",
+  "description": "Жизнь стикмена: работайте, учитесь, покупайте и прокачивайте персонажа.",
+  "icon": "🕹️",
+  "colors": [
+    "#9ccc65",
+    "#33691e"
+  ]
+}

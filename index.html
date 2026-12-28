@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flashback Arcade — каталог старых Flash-игр</title>
+  <meta name="description" content="Каталог классических Flash-игр: Plants vs. Zombies, Age of War, Bloons TD, Happy Wheels, Super Mario 63 и другие. Играются в браузере через Ruffle.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="./">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#ffd23f" d="M13 1 4 14h6l-1 9 9-13h-6z"/></svg>
+        Flashback <b>Arcade</b>
+      </a>
+      <span class="top-tag">архив старых Flash-игр</span>
+      <a class="top-link" href="#about">О сайте</a>
+    </div>
+  </header>
+
+  <div class="wrap layout">
+    <aside class="side">
+      <div class="box">
+        <h2>Жанры</h2>
+        <ul id="genres" class="genre-list"></ul>
+      </div>
+      <div class="box">
+        <h2>Случайная игра</h2>
+        <div class="side-pad">
+          <button id="random" class="btn btn-block" type="button">Мне повезёт</button>
+        </div>
+      </div>
+      <div class="box" id="about">
+        <h2>О сайте</h2>
+        <div class="side-pad side-text">
+          <p>Тут лежат игры, в которые все играли в школе и дома. Они запускаются прямо в браузере через <a href="https://ruffle.rs" target="_blank" rel="noopener">Ruffle</a>, никакой Flash ставить не нужно.</p>
+          <p class="small">Игры принадлежат их авторам. Сайт некоммерческий.</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <div class="page-head">
+        <h1>Каталог Flash-игр</h1>
+        <p>Нажми на игру — она откроется в плеере. Звук включается кликом по игре.</p>
+      </div>
+
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Поиск по названию, жанру или автору…" autocomplete="off" aria-label="Поиск игры">
+        <span id="count" class="count"></span>
+      </div>
+
+      <div id="grid" class="grid"></div>
+
+      <div id="empty" class="notice" hidden>
+        <p>По запросу ничего не нашлось.</p>
+        <button id="reset" class="btn" type="button">Показать все игры</button>
+      </div>
+
+      <div id="load-error" class="notice" hidden>
+        <p><b>Не получилось загрузить список игр.</b></p>
+        <p>Открой сайт через локальный сервер: <code>python -m http.server 8000</code> или <code>npm start</code>. На GitHub Pages всё заработает сразу.</p>
+      </div>
+    </main>
+  </div>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Flashback Arcade — личный архив. Игры запускает <a href="https://ruffle.rs" target="_blank" rel="noopener">Ruffle</a>.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/catalog.js"></script>
+</body>
+</html>

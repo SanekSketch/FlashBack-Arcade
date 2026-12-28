@@ -1,0 +1,14 @@
+{
+  "title": "Plants vs. Zombies",
+  "year": 2009,
+  "genre": "Стратегия",
+  "author": "PopCap Games",
+  "description": "Оригинальная браузерная версия легендарной защиты газона от зомби. Сохранённая страница PopCap 2009 года.",
+  "icon": "🌻",
+  "colors": [
+    "#4caf50",
+    "#1b5e20"
+  ],
+  "featured": true,
+  "entry": "index.html"
+}

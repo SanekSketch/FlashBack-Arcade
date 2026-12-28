@@ -1,0 +1,12 @@
+{
+  "title": "Papa's Pizzeria",
+  "year": 2007,
+  "genre": "Симулятор",
+  "author": "Flipline Studios",
+  "description": "Принимайте заказы, готовьте пиццу и зарабатывайте чаевые.",
+  "icon": "🍕",
+  "colors": [
+    "#ef5350",
+    "#6a1b9a"
+  ]
+}

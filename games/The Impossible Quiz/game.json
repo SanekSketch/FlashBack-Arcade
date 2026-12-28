@@ -1,0 +1,12 @@
+{
+  "title": "The Impossible Quiz",
+  "year": 2007,
+  "genre": "Головоломка",
+  "author": "Splapp-me-do",
+  "description": "Абсурдная викторина, где правильный ответ почти всегда не тот, что кажется.",
+  "icon": "❓",
+  "colors": [
+    "#ffee58",
+    "#f57f17"
+  ]
+}

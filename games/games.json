@@ -1,0 +1,671 @@
+{
+  "site": "Flashback Arcade",
+  "games": [
+    {
+      "id": "pvz-flash",
+      "title": "Plants vs. Zombies",
+      "folder": "PvZ Flash",
+      "type": "html",
+      "entry": "games/PvZ%20Flash/index.html",
+      "cover": "games/PvZ%20Flash/cover.jpg",
+      "year": 2009,
+      "genre": "Стратегия",
+      "author": "PopCap Games",
+      "description": "Оригинальная браузерная версия легендарной защиты газона от зомби. Сохранённая страница PopCap 2009 года.",
+      "icon": "🌻",
+      "colors": [
+        "#4caf50",
+        "#1b5e20"
+      ],
+      "featured": true
+    },
+    {
+      "id": "age-of-war",
+      "title": "Age of War",
+      "folder": "Age of War",
+      "type": "swf",
+      "entry": "games/Age%20of%20War/game.swf",
+      "cover": "games/Age%20of%20War/cover.jpg",
+      "year": 2008,
+      "genre": "Стратегия",
+      "author": "Louissi",
+      "description": "Стройте базу, открывайте новые эпохи и уничтожьте вражескую базу раньше, чем это сделают с вами.",
+      "icon": "⚔️",
+      "colors": [
+        "#ff7043",
+        "#bf360c"
+      ],
+      "featured": false
+    },
+    {
+      "id": "alien-hominid",
+      "title": "Alien Hominid",
+      "folder": "Alien Hominid",
+      "type": "swf",
+      "entry": "games/Alien%20Hominid/game.swf",
+      "cover": "games/Alien%20Hominid/cover.jpg",
+      "year": 2002,
+      "genre": "Экшен",
+      "author": "The Behemoth",
+      "description": "Жёлтый пришелец с бластером против агентов ФБР. Первый большой хит Newgrounds.",
+      "icon": "👽",
+      "colors": [
+        "#66bb6a",
+        "#2e7d32"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bloons-td",
+      "title": "Bloons TD",
+      "folder": "Bloons TD",
+      "type": "swf",
+      "entry": "games/Bloons%20TD/game.swf",
+      "cover": "games/Bloons%20TD/cover.jpg",
+      "year": 2007,
+      "genre": "Tower Defense",
+      "author": "Ninja Kiwi",
+      "description": "Лопните все шарики: ставьте обезьян с дротиками и улучшайте защиту.",
+      "icon": "🎈",
+      "colors": [
+        "#42a5f5",
+        "#1565c0"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bloxorz",
+      "title": "Bloxorz",
+      "folder": "Bloxorz",
+      "type": "swf",
+      "entry": "games/Bloxorz/game.swf",
+      "cover": "games/Bloxorz/cover.jpg",
+      "year": 2007,
+      "genre": "Головоломка",
+      "author": "Damien Clarke",
+      "description": "Катайте блок по платформе и закатите его в люк, не уронив в пропасть.",
+      "icon": "🧊",
+      "colors": [
+        "#ab47bc",
+        "#6a1b9a"
+      ],
+      "featured": false
+    },
+    {
+      "id": "canabalt",
+      "title": "Canabalt",
+      "folder": "Canabalt",
+      "type": "swf",
+      "entry": "games/Canabalt/game.swf",
+      "cover": "games/Canabalt/cover.jpg",
+      "year": 2009,
+      "genre": "Раннер",
+      "author": "Adam Saltsman",
+      "description": "Бегите по крышам разрушающегося города. Один клик — один прыжок.",
+      "icon": "🏃",
+      "colors": [
+        "#78909c",
+        "#37474f"
+      ],
+      "featured": false
+    },
+    {
+      "id": "crush-the-castle",
+      "title": "Crush the Castle",
+      "folder": "Crush the Castle",
+      "type": "swf",
+      "entry": "games/Crush%20the%20Castle/game.swf",
+      "cover": "games/Crush%20the%20Castle/cover.jpg",
+      "year": 2009,
+      "genre": "Физика",
+      "author": "Armor Games",
+      "description": "Стреляйте из требушета и разнесите замок вместе с королём.",
+      "icon": "🏰",
+      "colors": [
+        "#ffa726",
+        "#e65100"
+      ],
+      "featured": false
+    },
+    {
+      "id": "desktop-tower-defense",
+      "title": "Desktop Tower Defense",
+      "folder": "Desktop Tower Defense",
+      "type": "swf",
+      "entry": "games/Desktop%20Tower%20Defense/game.swf",
+      "cover": "games/Desktop%20Tower%20Defense/cover.jpg",
+      "year": 2007,
+      "genre": "Tower Defense",
+      "author": "Paul Preece",
+      "description": "Классика жанра: расставляйте башни на сетке и не дайте врагам пройти.",
+      "icon": "🖥️",
+      "colors": [
+        "#26a69a",
+        "#00695c"
+      ],
+      "featured": false
+    },
+    {
+      "id": "dino-run",
+      "title": "Dino Run",
+      "folder": "Dino Run",
+      "type": "swf",
+      "entry": "games/Dino%20Run/game.swf",
+      "cover": "games/Dino%20Run/cover.jpg",
+      "year": 2008,
+      "genre": "Раннер",
+      "author": "PixelJAM",
+      "description": "Убегайте от стены огня и собирайте яйца динозавров в пиксельном мире.",
+      "icon": "🦖",
+      "colors": [
+        "#8d6e63",
+        "#4e342e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "duck-life",
+      "title": "Duck Life",
+      "folder": "Duck Life",
+      "type": "swf",
+      "entry": "games/Duck%20Life/game.swf",
+      "cover": "games/Duck%20Life/cover.jpg",
+      "year": 2007,
+      "genre": "Гонки",
+      "author": "Wix Games",
+      "description": "Тренируйте утёнка и выиграйте чемпионат по бегу, плаванию и полёту.",
+      "icon": "🦆",
+      "colors": [
+        "#ffca28",
+        "#f57f17"
+      ],
+      "featured": false
+    },
+    {
+      "id": "earn-to-die",
+      "title": "Earn to Die",
+      "folder": "Earn to Die",
+      "type": "swf",
+      "entry": "games/Earn%20to%20Die/game.swf",
+      "cover": "games/Earn%20to%20Die/cover.jpg",
+      "year": 2010,
+      "genre": "Гонки",
+      "author": "Not Doppler",
+      "description": "Прокачайте машину и прорвитесь сквозь орды зомби к спасательному вертолёту.",
+      "icon": "🚗",
+      "colors": [
+        "#ef5350",
+        "#b71c1c"
+      ],
+      "featured": false
+    },
+    {
+      "id": "epic-battle-fantasy",
+      "title": "Epic Battle Fantasy",
+      "folder": "Epic Battle Fantasy",
+      "type": "swf",
+      "entry": "games/Epic%20Battle%20Fantasy/game.swf",
+      "cover": "games/Epic%20Battle%20Fantasy/cover.jpg",
+      "year": 2008,
+      "genre": "RPG",
+      "author": "Matt Roszak",
+      "description": "Пошаговые бои с монстрами, прокачка и много оружия в классической flash-RPG.",
+      "icon": "✨",
+      "colors": [
+        "#5c6bc0",
+        "#283593"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fireboy-and-watergirl",
+      "title": "Fireboy and Watergirl",
+      "folder": "Fireboy and Watergirl",
+      "type": "swf",
+      "entry": "games/Fireboy%20and%20Watergirl/game.swf",
+      "cover": "games/Fireboy%20and%20Watergirl/cover.jpg",
+      "year": 2009,
+      "genre": "Головоломка",
+      "author": "Oslo Albet",
+      "description": "Проведите Огня и Воду через Храм Леса. Играйте вдвоём за одним компьютером.",
+      "icon": "🔥",
+      "colors": [
+        "#ff7043",
+        "#00897b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "gemcraft",
+      "title": "GemCraft",
+      "folder": "GemCraft",
+      "type": "swf",
+      "entry": "games/GemCraft/game.swf",
+      "cover": "games/GemCraft/cover.jpg",
+      "year": 2008,
+      "genre": "Tower Defense",
+      "author": "Game in a Bottle",
+      "description": "Собирайте драгоценные камни, вставляйте их в башни и защищайте волшебника.",
+      "icon": "💎",
+      "colors": [
+        "#26c6da",
+        "#00838f"
+      ],
+      "featured": false
+    },
+    {
+      "id": "happy-wheels",
+      "title": "Happy Wheels",
+      "folder": "Happy Wheels",
+      "type": "swf",
+      "entry": "games/Happy%20Wheels/game.swf",
+      "cover": "games/Happy%20Wheels/cover.jpg",
+      "year": 2010,
+      "genre": "Физика",
+      "author": "Fancy Force",
+      "description": "Безумные персонажи на транспортных средствах и очень болезненные препятствия.",
+      "icon": "🛒",
+      "colors": [
+        "#ffb74d",
+        "#d84315"
+      ],
+      "featured": false
+    },
+    {
+      "id": "interactive-buddy",
+      "title": "Interactive Buddy",
+      "folder": "Interactive Buddy",
+      "type": "swf",
+      "entry": "games/Interactive%20Buddy/game.swf",
+      "cover": "games/Interactive%20Buddy/cover.jpg",
+      "year": 2004,
+      "genre": "Песочница",
+      "author": "Shock Value",
+      "description": "Бейте, жгите и мучайте резинового человечка. Легенда ранних Flash-сайтов.",
+      "icon": "🧸",
+      "colors": [
+        "#f06292",
+        "#880e4f"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kingdom-rush",
+      "title": "Kingdom Rush",
+      "folder": "Kingdom Rush",
+      "type": "swf",
+      "entry": "games/Kingdom%20Rush/game.swf",
+      "cover": "games/Kingdom%20Rush/cover.jpg",
+      "year": 2011,
+      "genre": "Tower Defense",
+      "author": "Ironhide Game Studio",
+      "description": "Одна из лучших башенных защит: герой, башни, заклинания и орды врагов.",
+      "icon": "🛡️",
+      "colors": [
+        "#c0ca33",
+        "#827717"
+      ],
+      "featured": false
+    },
+    {
+      "id": "line-rider",
+      "title": "Line Rider",
+      "folder": "Line Rider",
+      "type": "swf",
+      "entry": "games/Line%20Rider/game.swf",
+      "cover": "games/Line%20Rider/cover.jpg",
+      "year": 2006,
+      "genre": "Песочница",
+      "author": "Boštjan Čadež",
+      "description": "Нарисуйте трассу и отправьте сани с человечком в свободный полёт.",
+      "icon": "🛷",
+      "colors": [
+        "#4dd0e1",
+        "#01579b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "motherload",
+      "title": "Motherload",
+      "folder": "Motherload",
+      "type": "swf",
+      "entry": "games/Motherload/game.swf",
+      "cover": "games/Motherload/cover.jpg",
+      "year": 2004,
+      "genre": "Аркада",
+      "author": "XGen Studios",
+      "description": "Копайте вглубь Марса, добывайте руду и улучшайте свой бур.",
+      "icon": "⛏️",
+      "colors": [
+        "#a1887f",
+        "#4e342e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "n",
+      "title": "N",
+      "folder": "N",
+      "type": "swf",
+      "entry": "games/N/game.swf",
+      "cover": "games/N/cover.jpg",
+      "year": 2004,
+      "genre": "Платформер",
+      "author": "Metanet Software",
+      "description": "Ниндзя, парящие в воздухе, и очень сложные уровни на время.",
+      "icon": "🥷",
+      "colors": [
+        "#90a4ae",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
+      "id": "papa-s-pizzeria",
+      "title": "Papa's Pizzeria",
+      "folder": "Papa's Pizzeria",
+      "type": "swf",
+      "entry": "games/Papa's%20Pizzeria/game.swf",
+      "cover": "games/Papa's%20Pizzeria/cover.jpg",
+      "year": 2007,
+      "genre": "Симулятор",
+      "author": "Flipline Studios",
+      "description": "Принимайте заказы, готовьте пиццу и зарабатывайте чаевые.",
+      "icon": "🍕",
+      "colors": [
+        "#ef5350",
+        "#6a1b9a"
+      ],
+      "featured": false
+    },
+    {
+      "id": "portal-the-flash-game",
+      "title": "Portal: The Flash Game",
+      "folder": "Portal - The Flash Game",
+      "type": "swf",
+      "entry": "games/Portal%20-%20The%20Flash%20Game/game.swf",
+      "cover": "games/Portal%20-%20The%20Flash%20Game/cover.jpg",
+      "year": 2007,
+      "genre": "Головоломка",
+      "author": "WeCreateStuff",
+      "description": "Flash-версия Portal: стреляйте порталами и проходите тестовые комнаты Aperture.",
+      "icon": "🔵",
+      "colors": [
+        "#42a5f5",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
+      "id": "qwop",
+      "title": "QWOP",
+      "folder": "QWOP",
+      "type": "swf",
+      "entry": "games/QWOP/game.swf",
+      "cover": "games/QWOP/cover.jpg",
+      "year": 2008,
+      "genre": "Спорт",
+      "author": "Bennett Foddy",
+      "description": "Заставьте бегуна пробежать стометровку, управляя каждым мускулом по отдельности.",
+      "icon": "🦵",
+      "colors": [
+        "#ffd54f",
+        "#455a64"
+      ],
+      "featured": false
+    },
+    {
+      "id": "riddle-school",
+      "title": "Riddle School",
+      "folder": "Riddle School",
+      "type": "swf",
+      "entry": "games/Riddle%20School/game.swf",
+      "cover": "games/Riddle%20School/cover.jpg",
+      "year": 2006,
+      "genre": "Квест",
+      "author": "Jonochrome",
+      "description": "Классический point-and-click квест: сбегите из школы, решая загадки.",
+      "icon": "🚪",
+      "colors": [
+        "#4fc3f7",
+        "#0277bd"
+      ],
+      "featured": false
+    },
+    {
+      "id": "run-3",
+      "title": "Run 3",
+      "folder": "Run 3",
+      "type": "swf",
+      "entry": "games/Run%203/game.swf",
+      "cover": "games/Run%203/cover.jpg",
+      "year": 2014,
+      "genre": "Раннер",
+      "author": "Player 03",
+      "description": "Бегите по туннелям в невесомости и не упадите в пустоту.",
+      "icon": "🏃",
+      "colors": [
+        "#7e57c2",
+        "#311b92"
+      ],
+      "featured": false
+    },
+    {
+      "id": "shift",
+      "title": "Shift",
+      "folder": "Shift",
+      "type": "swf",
+      "entry": "games/Shift/game.swf",
+      "cover": "games/Shift/cover.jpg",
+      "year": 2007,
+      "genre": "Головоломка",
+      "author": "Armor Games",
+      "description": "Нажмите Shift, чтобы перевернуть мир вверх ногами и пройти уровень.",
+      "icon": "⬛",
+      "colors": [
+        "#bdbdbd",
+        "#212121"
+      ],
+      "featured": false
+    },
+    {
+      "id": "stick-rpg",
+      "title": "Stick RPG",
+      "folder": "Stick RPG",
+      "type": "swf",
+      "entry": "games/Stick%20RPG/game.swf",
+      "cover": "games/Stick%20RPG/cover.jpg",
+      "year": 2003,
+      "genre": "RPG",
+      "author": "XGen Studios",
+      "description": "Жизнь стикмена: работайте, учитесь, покупайте и прокачивайте персонажа.",
+      "icon": "🕹️",
+      "colors": [
+        "#9ccc65",
+        "#33691e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "strike-force-heroes",
+      "title": "Strike Force Heroes",
+      "folder": "Strike Force Heroes",
+      "type": "swf",
+      "entry": "games/Strike%20Force%20Heroes/game.swf",
+      "cover": "games/Strike%20Force%20Heroes/cover.jpg",
+      "year": 2012,
+      "genre": "Шутер",
+      "author": "Sky9 Games",
+      "description": "Динамичный шутер с прокачкой, оружием и множеством классов бойцов.",
+      "icon": "🔫",
+      "colors": [
+        "#ff8a65",
+        "#4e342e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "super-mario-63",
+      "title": "Super Mario 63",
+      "folder": "Super Mario 63",
+      "type": "swf",
+      "entry": "games/Super%20Mario%2063/game.swf",
+      "cover": "games/Super%20Mario%2063/cover.jpg",
+      "year": 2009,
+      "genre": "Платформер",
+      "author": "Runouw",
+      "description": "Огромный фанатский платформер по мотивам Mario 64 и Sunshine.",
+      "icon": "🍄",
+      "colors": [
+        "#e53935",
+        "#1565c0"
+      ],
+      "featured": false
+    },
+    {
+      "id": "swords-and-sandals-2",
+      "title": "Swords and Sandals 2",
+      "folder": "Swords and Sandals 2",
+      "type": "swf",
+      "entry": "games/Swords%20and%20Sandals%202/game.swf",
+      "cover": "games/Swords%20and%20Sandals%202/cover.jpg",
+      "year": 2006,
+      "genre": "RPG",
+      "author": "Oliver Joyce",
+      "description": "Создайте гладиатора, прокачайте его и победите на арене Императора.",
+      "icon": "🗡️",
+      "colors": [
+        "#ffb300",
+        "#5d4037"
+      ],
+      "featured": false
+    },
+    {
+      "id": "the-fancy-pants-adventure",
+      "title": "The Fancy Pants Adventure",
+      "folder": "The Fancy Pants Adventure",
+      "type": "swf",
+      "entry": "games/The%20Fancy%20Pants%20Adventure/game.swf",
+      "cover": "games/The%20Fancy%20Pants%20Adventure/cover.jpg",
+      "year": 2006,
+      "genre": "Платформер",
+      "author": "Brad Borne",
+      "description": "Очень плавный платформер про человечка в штанах, который бегает и скользит по стенам.",
+      "icon": "👖",
+      "colors": [
+        "#4fc3f7",
+        "#1a237e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "the-impossible-quiz",
+      "title": "The Impossible Quiz",
+      "folder": "The Impossible Quiz",
+      "type": "swf",
+      "entry": "games/The%20Impossible%20Quiz/game.swf",
+      "cover": "games/The%20Impossible%20Quiz/cover.jpg",
+      "year": 2007,
+      "genre": "Головоломка",
+      "author": "Splapp-me-do",
+      "description": "Абсурдная викторина, где правильный ответ почти всегда не тот, что кажется.",
+      "icon": "❓",
+      "colors": [
+        "#ffee58",
+        "#f57f17"
+      ],
+      "featured": false
+    },
+    {
+      "id": "the-last-stand",
+      "title": "The Last Stand",
+      "folder": "The Last Stand",
+      "type": "swf",
+      "entry": "games/The%20Last%20Stand/game.swf",
+      "cover": "games/The%20Last%20Stand/cover.jpg",
+      "year": 2006,
+      "genre": "Экшен",
+      "author": "ConArtists",
+      "description": "Отбивайтесь от зомби днём, ищите припасы ночью и доберитесь до эвакуации.",
+      "icon": "🧟",
+      "colors": [
+        "#8bc34a",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
+      "id": "the-world-s-hardest-game",
+      "title": "The World's Hardest Game",
+      "folder": "The World's Hardest Game",
+      "type": "swf",
+      "entry": "games/The%20World's%20Hardest%20Game/game.swf",
+      "cover": "games/The%20World's%20Hardest%20Game/cover.jpg",
+      "year": 2008,
+      "genre": "Аркада",
+      "author": "Stephen Critoph",
+      "description": "Красный квадрат, синие шары и очень честное название.",
+      "icon": "🟥",
+      "colors": [
+        "#e53935",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
+      "id": "this-is-the-only-level",
+      "title": "This is the Only Level",
+      "folder": "This is the Only Level",
+      "type": "swf",
+      "entry": "games/This%20is%20the%20Only%20Level/game.swf",
+      "cover": "games/This%20is%20the%20Only%20Level/cover.jpg",
+      "year": 2009,
+      "genre": "Головоломка",
+      "author": "Armor Games",
+      "description": "Один уровень, но каждый раз со слоном происходит что-то новое.",
+      "icon": "🐘",
+      "colors": [
+        "#90a4ae",
+        "#455a64"
+      ],
+      "featured": false
+    },
+    {
+      "id": "warfare-1917",
+      "title": "Warfare 1917",
+      "folder": "Warfare 1917",
+      "type": "swf",
+      "entry": "games/Warfare%201917/game.swf",
+      "cover": "games/Warfare%201917/cover.jpg",
+      "year": 2008,
+      "genre": "Стратегия",
+      "author": "ConArtists",
+      "description": "Управляйте войсками Первой мировой: пехота, танки, артиллерия и авиация.",
+      "icon": "🪖",
+      "colors": [
+        "#a1887f",
+        "#3e2723"
+      ],
+      "featured": false
+    },
+    {
+      "id": "zombotron",
+      "title": "Zombotron",
+      "folder": "Zombotron",
+      "type": "swf",
+      "entry": "games/Zombotron/game.swf",
+      "cover": "games/Zombotron/cover.jpg",
+      "year": 2011,
+      "genre": "Экшен",
+      "author": "Ant.Karlov",
+      "description": "Атмосферный платформер-шутер про выжившего на планете зомби.",
+      "icon": "🧟‍♂️",
+      "colors": [
+        "#7cb342",
+        "#1b1b1b"
+      ],
+      "featured": false
+    }
+  ]
+}

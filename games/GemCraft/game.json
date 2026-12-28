@@ -1,0 +1,12 @@
+{
+  "title": "GemCraft",
+  "year": 2008,
+  "genre": "Tower Defense",
+  "author": "Game in a Bottle",
+  "description": "Собирайте драгоценные камни, вставляйте их в башни и защищайте волшебника.",
+  "icon": "💎",
+  "colors": [
+    "#26c6da",
+    "#00838f"
+  ]
+}

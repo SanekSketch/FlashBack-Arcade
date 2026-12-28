@@ -1,0 +1,10 @@
+{
+  "name": "flashback-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static catalog of legendary Flash games that run in the browser through Ruffle.",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "games": "node tools/update-games.mjs"
+  }
+}

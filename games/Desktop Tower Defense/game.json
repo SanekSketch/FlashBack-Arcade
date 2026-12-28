@@ -1,0 +1,12 @@
+{
+  "title": "Desktop Tower Defense",
+  "year": 2007,
+  "genre": "Tower Defense",
+  "author": "Paul Preece",
+  "description": "Классика жанра: расставляйте башни на сетке и не дайте врагам пройти.",
+  "icon": "🖥️",
+  "colors": [
+    "#26a69a",
+    "#00695c"
+  ]
+}

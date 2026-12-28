@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Игра — Flashback Arcade</title>
+  <meta name="description" content="Классические Flash-игры онлайн через Ruffle.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Ruffle settings must exist before ruffle.js loads.
+    window.RufflePlayer = window.RufflePlayer || {};
+    window.RufflePlayer.config = {
+      autoplay: "auto",
+      unmuteOverlay: "visible",
+      letterbox: "on",
+      scale: "showAll",
+      quality: "high",
+      splashScreen: false,
+      fullscreenEnabled: true,
+      openUrlMode: "allow",
+      allowScriptAccess: true,
+      warnOnUnsupportedContent: false,
+      contextMenu: "on",
+      showSwfDownload: false
+    };
+  </script>
+  <script src="assets/ruffle/ruffle.js"></script>
+</head>
+<body class="play-page">
+  <header class="player-bar">
+    <a class="back" href="./">← Все игры</a>
+    <div class="player-title">
+      <img id="g-cover" class="player-cover" alt="" hidden>
+      <div>
+        <h1 id="g-title">Загрузка…</h1>
+        <p id="g-meta" class="player-meta"></p>
+      </div>
+    </div>
+    <div class="player-actions">
+      <button id="btn-reload" class="btn" type="button">Заново</button>
+      <button id="btn-fullscreen" class="btn btn-yellow" type="button">Во весь экран</button>
+    </div>
+  </header>
+
+  <main class="stage-wrap">
+    <div id="stage" class="stage">
+      <div id="loader" class="stage-loader">
+        <div class="spinner"></div>
+        <p id="loader-text">Загрузка игры…</p>
+      </div>
+    </div>
+    <p id="hint" class="stage-hint"></p>
+  </main>
+
+  <div id="not-found" class="notice notice-center" hidden>
+    <p><b>Такой игры нет в каталоге.</b></p>
+    <p>Возможно, ссылка устарела.</p>
+    <a class="btn btn-yellow" href="./">← Вернуться к играм</a>
+  </div>
+
+  <script src="assets/js/player.js"></script>
+</body>
+</html>

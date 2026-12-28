@@ -1,0 +1,12 @@
+{
+  "title": "Fireboy and Watergirl",
+  "year": 2009,
+  "genre": "Головоломка",
+  "author": "Oslo Albet",
+  "description": "Проведите Огня и Воду через Храм Леса. Играйте вдвоём за одним компьютером.",
+  "icon": "🔥",
+  "colors": [
+    "#ff7043",
+    "#00897b"
+  ]
+}

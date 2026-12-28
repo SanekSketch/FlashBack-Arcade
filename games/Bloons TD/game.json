@@ -1,0 +1,12 @@
+{
+  "title": "Bloons TD",
+  "year": 2007,
+  "genre": "Tower Defense",
+  "author": "Ninja Kiwi",
+  "description": "Лопните все шарики: ставьте обезьян с дротиками и улучшайте защиту.",
+  "icon": "🎈",
+  "colors": [
+    "#42a5f5",
+    "#1565c0"
+  ]
+}

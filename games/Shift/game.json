@@ -1,0 +1,12 @@
+{
+  "title": "Shift",
+  "year": 2007,
+  "genre": "Головоломка",
+  "author": "Armor Games",
+  "description": "Нажмите Shift, чтобы перевернуть мир вверх ногами и пройти уровень.",
+  "icon": "⬛",
+  "colors": [
+    "#bdbdbd",
+    "#212121"
+  ]
+}

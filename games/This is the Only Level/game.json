@@ -1,0 +1,12 @@
+{
+  "title": "This is the Only Level",
+  "year": 2009,
+  "genre": "Головоломка",
+  "author": "Armor Games",
+  "description": "Один уровень, но каждый раз со слоном происходит что-то новое.",
+  "icon": "🐘",
+  "colors": [
+    "#90a4ae",
+    "#455a64"
+  ]
+}

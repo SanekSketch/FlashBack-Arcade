@@ -1,0 +1,12 @@
+{
+  "title": "Riddle School",
+  "year": 2006,
+  "genre": "Квест",
+  "author": "Jonochrome",
+  "description": "Классический point-and-click квест: сбегите из школы, решая загадки.",
+  "icon": "🚪",
+  "colors": [
+    "#4fc3f7",
+    "#0277bd"
+  ]
+}

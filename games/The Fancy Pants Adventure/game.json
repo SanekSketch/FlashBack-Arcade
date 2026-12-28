@@ -1,0 +1,12 @@
+{
+  "title": "The Fancy Pants Adventure",
+  "year": 2006,
+  "genre": "Платформер",
+  "author": "Brad Borne",
+  "description": "Очень плавный платформер про человечка в штанах, который бегает и скользит по стенам.",
+  "icon": "👖",
+  "colors": [
+    "#4fc3f7",
+    "#1a237e"
+  ]
+}
