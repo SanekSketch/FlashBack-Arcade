@@ -1,0 +1,12 @@
+{
+  "title": "Papa's Taco Mia",
+  "year": 2011,
+  "genre": "Симулятор",
+  "author": "Flipline Studios",
+  "description": "Готовьте тако по заказам: мясо, соусы и начинка.",
+  "icon": "🌮",
+  "colors": [
+    "#aed581",
+    "#33691e"
+  ]
+}

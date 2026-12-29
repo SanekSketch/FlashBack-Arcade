@@ -1,0 +1,12 @@
+{
+  "title": "Sonny",
+  "year": 2007,
+  "genre": "RPG",
+  "author": "Armor Games",
+  "description": "Пошаговая RPG про зомби: прокачка, способности и бои за выживание.",
+  "icon": "🧟",
+  "colors": [
+    "#78909c",
+    "#1c262b"
+  ]
+}

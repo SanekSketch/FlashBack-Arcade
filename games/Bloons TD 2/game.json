@@ -1,0 +1,12 @@
+{
+  "title": "Bloons TD 2",
+  "year": 2008,
+  "genre": "Tower Defense",
+  "author": "Ninja Kiwi",
+  "description": "Вторая часть башенной защиты с обезьянами: новые башни, улучшения и ещё больше шариков.",
+  "icon": "🎈",
+  "colors": [
+    "#42a5f5",
+    "#0d47a1"
+  ]
+}

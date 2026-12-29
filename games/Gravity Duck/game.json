@@ -1,0 +1,12 @@
+{
+  "title": "Gravity Duck",
+  "year": 2010,
+  "genre": "Головоломка",
+  "author": "Ravenous Games",
+  "description": "Утёнок переворачивает гравитацию, чтобы собрать золотые яйца.",
+  "icon": "🦆",
+  "colors": [
+    "#ffd54f",
+    "#1b5e20"
+  ]
+}

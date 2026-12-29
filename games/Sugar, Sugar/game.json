@@ -1,0 +1,12 @@
+{
+  "title": "Sugar, Sugar",
+  "year": 2009,
+  "genre": "Головоломка",
+  "author": "Bart Bonte",
+  "description": "Рисуйте линии и направляйте сахарные шарики в чашку.",
+  "icon": "🍬",
+  "colors": [
+    "#f06292",
+    "#880e4f"
+  ]
+}

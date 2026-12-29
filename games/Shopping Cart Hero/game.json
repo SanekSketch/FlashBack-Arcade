@@ -1,0 +1,12 @@
+{
+  "title": "Shopping Cart Hero",
+  "year": 2009,
+  "genre": "Физика",
+  "author": "MonkeyWantBanana",
+  "description": "Разгоняйте тележку из супермаркета и прыгайте как можно дальше.",
+  "icon": "🛒",
+  "colors": [
+    "#ffb74d",
+    "#e65100"
+  ]
+}

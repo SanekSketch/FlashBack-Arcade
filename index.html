@@ -9,29 +9,45 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header class="top">
-    <div class="wrap">
-      <a class="logo" href="./">
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#ffd23f" d="M13 1 4 14h6l-1 9 9-13h-6z"/></svg>
-        Flashback <b>Arcade</b>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="logo" href="./" aria-label="Flashback Arcade — на главную">
+        <span class="logo-main">Flashback</span><span class="logo-sub">Arcade</span>
       </a>
-      <span class="top-tag">архив старых Flash-игр</span>
-      <a class="top-link" href="#about">О сайте</a>
+      <div class="head-right">
+        <div class="search-box">
+          <input id="search" type="search" placeholder="Поиск по названию, жанру или автору…" autocomplete="off" aria-label="Поиск игры">
+          <button class="search-btn" type="button" onclick="document.getElementById('search').focus()">Найти</button>
+        </div>
+        <div class="head-links">
+          <span>архив старых Flash-игр</span>
+          <a href="#about">О сайте</a>
+        </div>
+      </div>
     </div>
+    <nav class="main-nav" aria-label="Жанры">
+      <div class="wrap">
+        <ul id="genres" class="genre-list"></ul>
+      </div>
+    </nav>
   </header>
 
   <div class="wrap layout">
     <aside class="side">
-      <div class="box">
-        <h2>Жанры</h2>
-        <ul id="genres" class="genre-list"></ul>
+      <div class="box" id="featured-box">
+        <h2>Зацепи!</h2>
+        <div id="featured" class="featured"></div>
       </div>
-      <div class="box">
-        <h2>Случайная игра</h2>
-        <div class="side-pad">
-          <button id="random" class="btn btn-block" type="button">Мне повезёт</button>
+
+      <div class="box box-orange">
+        <h2>Популярное</h2>
+        <ul id="popular" class="pop-list"></ul>
+        <div class="pop-foot">
+          <a href="#grid" class="pop-more">все игры »</a>
+          <button id="random" class="btn-orange" type="button">★ Случайная игра ★</button>
         </div>
       </div>
+
       <div class="box" id="about">
         <h2>О сайте</h2>
         <div class="side-pad side-text">
@@ -42,27 +58,29 @@
     </aside>
 
     <main class="content">
-      <div class="page-head">
-        <h1>Каталог Flash-игр</h1>
-        <p>Нажми на игру — она откроется в плеере. Звук включается кликом по игре.</p>
-      </div>
+      <section class="panel">
+        <h2 class="panel-head">Каталог Flash-игр</h2>
+        <div class="panel-body">
+          <p class="panel-lead">Нажми на игру — она откроется в плеере. Звук включается кликом по игре.</p>
 
-      <div class="toolbar">
-        <input id="search" type="search" placeholder="Поиск по названию, жанру или автору…" autocomplete="off" aria-label="Поиск игры">
-        <span id="count" class="count"></span>
-      </div>
+          <div class="toolbar">
+            <span id="count" class="count"></span>
+            <button id="reset" class="btn" type="button" hidden>Показать все игры</button>
+          </div>
 
-      <div id="grid" class="grid"></div>
+          <div id="grid" class="grid"></div>
 
-      <div id="empty" class="notice" hidden>
-        <p>По запросу ничего не нашлось.</p>
-        <button id="reset" class="btn" type="button">Показать все игры</button>
-      </div>
+          <div id="empty" class="notice" hidden>
+            <p>По запросу ничего не нашлось.</p>
+            <button id="reset2" class="btn" type="button">Показать все игры</button>
+          </div>
 
-      <div id="load-error" class="notice" hidden>
-        <p><b>Не получилось загрузить список игр.</b></p>
-        <p>Открой сайт через локальный сервер: <code>python -m http.server 8000</code> или <code>npm start</code>. На GitHub Pages всё заработает сразу.</p>
-      </div>
+          <div id="load-error" class="notice" hidden>
+            <p><b>Не получилось загрузить список игр.</b></p>
+            <p>Открой сайт через локальный сервер: <code>python -m http.server 8000</code> или <code>npm start</code>. На GitHub Pages всё заработает сразу.</p>
+          </div>
+        </div>
+      </section>
     </main>
   </div>
 

@@ -1,0 +1,12 @@
+{
+  "title": "Duck Life 2",
+  "year": 2009,
+  "genre": "Гонки",
+  "author": "Wix Games",
+  "description": "Утёнок готовится к новому чемпионату: бег, плавание, полёт и прыжки.",
+  "icon": "🦆",
+  "colors": [
+    "#ffca28",
+    "#ef6c00"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Papa's Burgeria",
+  "year": 2010,
+  "genre": "Симулятор",
+  "author": "Flipline Studios",
+  "description": "Жарьте котлеты, собирайте бургеры и зарабатывайте чаевые.",
+  "icon": "🍔",
+  "colors": [
+    "#ffb74d",
+    "#bf360c"
+  ]
+}

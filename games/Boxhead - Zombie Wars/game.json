@@ -1,0 +1,12 @@
+{
+  "title": "Boxhead: Zombie Wars",
+  "year": 2006,
+  "genre": "Шутер",
+  "author": "Sean Cooper",
+  "description": "Квадратный герой с двумя пушками против бесконечных орд зомби.",
+  "icon": "🔫",
+  "colors": [
+    "#ef5350",
+    "#212121"
+  ]
+}

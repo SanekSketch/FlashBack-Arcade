@@ -1,0 +1,12 @@
+{
+  "title": "Minecraft Tower Defense",
+  "year": 2011,
+  "genre": "Tower Defense",
+  "author": "Krinios",
+  "description": "Башенная защита по мотивам Minecraft: ставьте блоки и отражайте волны.",
+  "icon": "⛏️",
+  "colors": [
+    "#8bc34a",
+    "#33691e"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "This is the Only Level 3",
+  "year": 2011,
+  "genre": "Головоломка",
+  "author": "Armor Games",
+  "description": "Слон возвращается: очередной один и тот же уровень, но каждый раз другой.",
+  "icon": "🐘",
+  "colors": [
+    "#b0bec5",
+    "#455a64"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Learn to Fly",
+  "year": 2009,
+  "genre": "Физика",
+  "author": "Light Bringer Games",
+  "description": "Помогите пингвину научиться летать: покупайте ускорители, крылья и топливо.",
+  "icon": "🐧",
+  "colors": [
+    "#81d4fa",
+    "#0d47a1"
+  ]
+}

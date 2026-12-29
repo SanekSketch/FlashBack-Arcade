@@ -1,0 +1,12 @@
+{
+  "title": "Donkey Kong 2",
+  "year": 2007,
+  "genre": "Аркада",
+  "author": "Nintendo",
+  "description": "Флеш-версия классической аркады про Конга и Марио.",
+  "icon": "🦍",
+  "colors": [
+    "#ffb74d",
+    "#4e342e"
+  ]
+}

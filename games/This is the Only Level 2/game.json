@@ -1,0 +1,12 @@
+{
+  "title": "This is the Only Level 2",
+  "year": 2010,
+  "genre": "Головоломка",
+  "author": "Armor Games",
+  "description": "Один уровень и десятки неожиданных правил для слона.",
+  "icon": "🐘",
+  "colors": [
+    "#90a4ae",
+    "#37474f"
+  ]
+}

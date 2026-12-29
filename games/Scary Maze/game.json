@@ -1,0 +1,12 @@
+{
+  "title": "Scary Maze",
+  "year": 2004,
+  "genre": "Аркада",
+  "author": "Jeremy Winterrowd",
+  "description": "Тот самый лабиринт, который все помнят. Проведите курсор до конца.",
+  "icon": "😱",
+  "colors": [
+    "#78909c",
+    "#111111"
+  ]
+}

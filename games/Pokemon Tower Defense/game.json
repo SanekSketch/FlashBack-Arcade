@@ -1,0 +1,12 @@
+{
+  "title": "Pokemon Tower Defense",
+  "year": 2011,
+  "genre": "Tower Defense",
+  "author": "Louissi",
+  "description": "Ставьте покемонов на пути врагов и прокачивайте их в боях.",
+  "icon": "⚡",
+  "colors": [
+    "#ffca28",
+    "#c62828"
+  ]
+}

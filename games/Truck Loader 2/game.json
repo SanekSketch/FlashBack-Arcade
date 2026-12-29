@@ -1,0 +1,12 @@
+{
+  "title": "Truck Loader 2",
+  "year": 2011,
+  "genre": "Головоломка",
+  "author": "Andrijan",
+  "description": "Новые уровни и механизмы для погрузчика с магнитом.",
+  "icon": "🚚",
+  "colors": [
+    "#ffcc80",
+    "#e65100"
+  ]
+}

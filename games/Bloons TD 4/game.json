@@ -1,0 +1,12 @@
+{
+  "title": "Bloons TD 4",
+  "year": 2010,
+  "genre": "Tower Defense",
+  "author": "Ninja Kiwi",
+  "description": "Самая известная часть классической Bloons TD: специализации башен и MOAB.",
+  "icon": "🎈",
+  "colors": [
+    "#4fc3f7",
+    "#0277bd"
+  ]
+}

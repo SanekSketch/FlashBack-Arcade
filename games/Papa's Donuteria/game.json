@@ -1,0 +1,12 @@
+{
+  "title": "Papa's Donuteria",
+  "year": 2014,
+  "genre": "Симулятор",
+  "author": "Flipline Studios",
+  "description": "Жарьте пончики, глазируйте и украшайте их как в лучшей пекарне.",
+  "icon": "🍩",
+  "colors": [
+    "#f48fb1",
+    "#880e4f"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Missile Game 3D",
+  "year": 2008,
+  "genre": "Аркада",
+  "author": "IriySoft",
+  "description": "Управляйте ракетой в туннеле и уклоняйтесь от препятствий.",
+  "icon": "🚀",
+  "colors": [
+    "#4dd0e1",
+    "#263238"
+  ]
+}

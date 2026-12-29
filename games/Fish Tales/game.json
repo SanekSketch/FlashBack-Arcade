@@ -1,0 +1,12 @@
+{
+  "title": "Fish Tales",
+  "year": 2007,
+  "genre": "Головоломка",
+  "author": "Big Fish Games",
+  "description": "Классика Big Fish: соединяйте одинаковых рыбок и очищайте аквариум.",
+  "icon": "🐟",
+  "colors": [
+    "#4dd0e1",
+    "#00695c"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Papa's Freezeria",
+  "year": 2011,
+  "genre": "Симулятор",
+  "author": "Flipline Studios",
+  "description": "Готовьте мороженое и молочные коктейли для посетителей пляжного кафе.",
+  "icon": "🍨",
+  "colors": [
+    "#4fc3f7",
+    "#0277bd"
+  ]
+}

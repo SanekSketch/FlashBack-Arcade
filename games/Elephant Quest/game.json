@@ -1,0 +1,12 @@
+{
+  "title": "Elephant Quest",
+  "year": 2009,
+  "genre": "Платформер",
+  "author": "Jay Armstrong",
+  "description": "Слон-исследователь с пушкой ищет приключения в больших пещерах.",
+  "icon": "🐘",
+  "colors": [
+    "#ffb74d",
+    "#4e342e"
+  ]
+}

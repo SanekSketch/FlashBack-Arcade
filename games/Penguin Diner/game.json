@@ -1,0 +1,12 @@
+{
+  "title": "Penguin Diner",
+  "year": 2007,
+  "genre": "Симулятор",
+  "author": "BigDoodleArcade",
+  "description": "Помогите пингвину обслуживать посетителей кафе в ледяной Антарктиде.",
+  "icon": "🐧",
+  "colors": [
+    "#4fc3f7",
+    "#01579b"
+  ]
+}

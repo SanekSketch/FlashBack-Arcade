@@ -20,6 +20,24 @@
       "featured": true
     },
     {
+      "id": "age-of-defense-8",
+      "title": "Age of Defense 8",
+      "folder": "Age of Defense 8",
+      "type": "swf",
+      "entry": "games/Age%20of%20Defense%208/game.swf",
+      "cover": "games/Age%20of%20Defense%208/cover.jpg",
+      "year": 2013,
+      "genre": "Tower Defense",
+      "author": "Artem Karpov",
+      "description": "Восьмая часть башенной защиты в каменном веке: люди против доисторических тварей.",
+      "icon": "🛡️",
+      "colors": [
+        "#8d6e63",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
       "id": "age-of-war",
       "title": "Age of War",
       "folder": "Age of War",
@@ -30,6 +48,24 @@
       "genre": "Стратегия",
       "author": "Louissi",
       "description": "Стройте базу, открывайте новые эпохи и уничтожьте вражескую базу раньше, чем это сделают с вами.",
+      "icon": "⚔️",
+      "colors": [
+        "#ff7043",
+        "#bf360c"
+      ],
+      "featured": false
+    },
+    {
+      "id": "age-of-war-2",
+      "title": "Age of War 2",
+      "folder": "Age of War 2",
+      "type": "swf",
+      "entry": "games/Age%20of%20War%202/game.swf",
+      "cover": "games/Age%20of%20War%202/cover.jpg",
+      "year": 2010,
+      "genre": "Стратегия",
+      "author": "Louissi",
+      "description": "Продолжение Age of War: новые эпохи, юниты и улучшенная база.",
       "icon": "⚔️",
       "colors": [
         "#ff7043",
@@ -74,6 +110,60 @@
       "featured": false
     },
     {
+      "id": "bloons-td-2",
+      "title": "Bloons TD 2",
+      "folder": "Bloons TD 2",
+      "type": "swf",
+      "entry": "games/Bloons%20TD%202/game.swf",
+      "cover": "games/Bloons%20TD%202/cover.jpg",
+      "year": 2008,
+      "genre": "Tower Defense",
+      "author": "Ninja Kiwi",
+      "description": "Вторая часть башенной защиты с обезьянами: новые башни, улучшения и ещё больше шариков.",
+      "icon": "🎈",
+      "colors": [
+        "#42a5f5",
+        "#0d47a1"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bloons-td-3",
+      "title": "Bloons TD 3",
+      "folder": "Bloons TD 3",
+      "type": "swf",
+      "entry": "games/Bloons%20TD%203/game.swf",
+      "cover": "games/Bloons%20TD%203/cover.jpg",
+      "year": 2009,
+      "genre": "Tower Defense",
+      "author": "Ninja Kiwi",
+      "description": "Продолжение Bloons TD: два пути, новые башни и крепкие керамические шарики.",
+      "icon": "🎈",
+      "colors": [
+        "#29b6f6",
+        "#01579b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bloons-td-4",
+      "title": "Bloons TD 4",
+      "folder": "Bloons TD 4",
+      "type": "swf",
+      "entry": "games/Bloons%20TD%204/game.swf",
+      "cover": "games/Bloons%20TD%204/cover.jpg",
+      "year": 2010,
+      "genre": "Tower Defense",
+      "author": "Ninja Kiwi",
+      "description": "Самая известная часть классической Bloons TD: специализации башен и MOAB.",
+      "icon": "🎈",
+      "colors": [
+        "#4fc3f7",
+        "#0277bd"
+      ],
+      "featured": false
+    },
+    {
       "id": "bloxorz",
       "title": "Bloxorz",
       "folder": "Bloxorz",
@@ -88,6 +178,78 @@
       "colors": [
         "#ab47bc",
         "#6a1b9a"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bowman",
+      "title": "Bowman",
+      "folder": "Bowman",
+      "type": "swf",
+      "entry": "games/Bowman/game.swf",
+      "cover": "games/Bowman/cover.jpg",
+      "year": 2006,
+      "genre": "Спорт",
+      "author": "Freeway Interactive",
+      "description": "Классическая стрельба из лука: рассчитайте угол и силу выстрела.",
+      "icon": "🏹",
+      "colors": [
+        "#aed581",
+        "#33691e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "boxhead-zombie-wars",
+      "title": "Boxhead: Zombie Wars",
+      "folder": "Boxhead - Zombie Wars",
+      "type": "swf",
+      "entry": "games/Boxhead%20-%20Zombie%20Wars/game.swf",
+      "cover": "games/Boxhead%20-%20Zombie%20Wars/cover.jpg",
+      "year": 2006,
+      "genre": "Шутер",
+      "author": "Sean Cooper",
+      "description": "Квадратный герой с двумя пушками против бесконечных орд зомби.",
+      "icon": "🔫",
+      "colors": [
+        "#ef5350",
+        "#212121"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bubble-tanks",
+      "title": "Bubble Tanks",
+      "folder": "Bubble Tanks",
+      "type": "swf",
+      "entry": "games/Bubble%20Tanks/game.swf",
+      "cover": "games/Bubble%20Tanks/cover.jpg",
+      "year": 2007,
+      "genre": "Шутер",
+      "author": "Hero Interactive",
+      "description": "Управляйте пузырём-танком, собирайте пузыри и растите до гиганта.",
+      "icon": "🫧",
+      "colors": [
+        "#4dd0e1",
+        "#01579b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "bubble-tanks-2",
+      "title": "Bubble Tanks 2",
+      "folder": "Bubble Tanks 2",
+      "type": "swf",
+      "entry": "games/Bubble%20Tanks%202/game.swf",
+      "cover": "games/Bubble%20Tanks%202/cover.jpg",
+      "year": 2008,
+      "genre": "Шутер",
+      "author": "Hero Interactive",
+      "description": "Продолжение пузырькового шутера: больше врагов и улучшений.",
+      "icon": "🫧",
+      "colors": [
+        "#26c6da",
+        "#006064"
       ],
       "featured": false
     },
@@ -110,6 +272,24 @@
       "featured": false
     },
     {
+      "id": "causality",
+      "title": "Causality",
+      "folder": "Causality",
+      "type": "swf",
+      "entry": "games/Causality/game.swf",
+      "cover": "games/Causality/cover.jpg",
+      "year": 2009,
+      "genre": "Головоломка",
+      "author": "Dismal",
+      "description": "Изометрия и логика: направляйте героя так, чтобы он добрался до выхода.",
+      "icon": "🌀",
+      "colors": [
+        "#90a4ae",
+        "#1a1a2e"
+      ],
+      "featured": false
+    },
+    {
       "id": "crush-the-castle",
       "title": "Crush the Castle",
       "folder": "Crush the Castle",
@@ -124,6 +304,42 @@
       "colors": [
         "#ffa726",
         "#e65100"
+      ],
+      "featured": false
+    },
+    {
+      "id": "crush-the-castle-2",
+      "title": "Crush the Castle 2",
+      "folder": "Crush the Castle 2",
+      "type": "swf",
+      "entry": "games/Crush%20the%20Castle%202/game.swf",
+      "cover": "games/Crush%20the%20Castle%202/cover.jpg",
+      "year": 2010,
+      "genre": "Физика",
+      "author": "Armor Games",
+      "description": "Новые замки, новые снаряды и ещё больше способов разнести всё вокруг.",
+      "icon": "🏰",
+      "colors": [
+        "#ffa726",
+        "#bf360c"
+      ],
+      "featured": false
+    },
+    {
+      "id": "demolition-city-2",
+      "title": "Demolition City 2",
+      "folder": "Demolition City 2",
+      "type": "swf",
+      "entry": "games/Demolition%20City%202/game.swf",
+      "cover": "games/Demolition%20City%202/cover.jpg",
+      "year": 2009,
+      "genre": "Физика",
+      "author": "Armor Games",
+      "description": "Расставляйте взрывчатку и сносите здания точно по заданию.",
+      "icon": "🏗️",
+      "colors": [
+        "#ffb74d",
+        "#5d4037"
       ],
       "featured": false
     },
@@ -164,6 +380,42 @@
       "featured": false
     },
     {
+      "id": "don-t-escape",
+      "title": "Don't Escape",
+      "folder": "Don't Escape",
+      "type": "swf",
+      "entry": "games/Don't%20Escape/game.swf",
+      "cover": "games/Don't%20Escape/cover.jpg",
+      "year": 2012,
+      "genre": "Квест",
+      "author": "Scriptwelder",
+      "description": "Point-and-click хоррор: успейте забаррикадировать дом до полнолуния.",
+      "icon": "🌙",
+      "colors": [
+        "#5c6bc0",
+        "#1a1a2e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "donkey-kong-2",
+      "title": "Donkey Kong 2",
+      "folder": "Donkey Kong 2",
+      "type": "swf",
+      "entry": "games/Donkey%20Kong%202/game.swf",
+      "cover": "games/Donkey%20Kong%202/cover.jpg",
+      "year": 2007,
+      "genre": "Аркада",
+      "author": "Nintendo",
+      "description": "Флеш-версия классической аркады про Конга и Марио.",
+      "icon": "🦍",
+      "colors": [
+        "#ffb74d",
+        "#4e342e"
+      ],
+      "featured": false
+    },
+    {
       "id": "duck-life",
       "title": "Duck Life",
       "folder": "Duck Life",
@@ -177,6 +429,60 @@
       "icon": "🦆",
       "colors": [
         "#ffca28",
+        "#f57f17"
+      ],
+      "featured": false
+    },
+    {
+      "id": "duck-life-2",
+      "title": "Duck Life 2",
+      "folder": "Duck Life 2",
+      "type": "swf",
+      "entry": "games/Duck%20Life%202/game.swf",
+      "cover": "games/Duck%20Life%202/cover.jpg",
+      "year": 2009,
+      "genre": "Гонки",
+      "author": "Wix Games",
+      "description": "Утёнок готовится к новому чемпионату: бег, плавание, полёт и прыжки.",
+      "icon": "🦆",
+      "colors": [
+        "#ffca28",
+        "#ef6c00"
+      ],
+      "featured": false
+    },
+    {
+      "id": "duck-life-3",
+      "title": "Duck Life 3",
+      "folder": "Duck Life 3",
+      "type": "swf",
+      "entry": "games/Duck%20Life%203/game.swf",
+      "cover": "games/Duck%20Life%203/cover.jpg",
+      "year": 2010,
+      "genre": "Гонки",
+      "author": "Wix Games",
+      "description": "Тренируйте утёнка и спасайте мир от пришельцев в третьей части.",
+      "icon": "🦆",
+      "colors": [
+        "#ffd54f",
+        "#e65100"
+      ],
+      "featured": false
+    },
+    {
+      "id": "duck-life-4",
+      "title": "Duck Life 4",
+      "folder": "Duck Life 4",
+      "type": "swf",
+      "entry": "games/Duck%20Life%204/game.swf",
+      "cover": "games/Duck%20Life%204/cover.jpg",
+      "year": 2013,
+      "genre": "Гонки",
+      "author": "Wix Games",
+      "description": "Утиная карьера продолжается: новые дисциплины, соперники и награды.",
+      "icon": "🦆",
+      "colors": [
+        "#ffe082",
         "#f57f17"
       ],
       "featured": false
@@ -200,6 +506,24 @@
       "featured": false
     },
     {
+      "id": "elephant-quest",
+      "title": "Elephant Quest",
+      "folder": "Elephant Quest",
+      "type": "swf",
+      "entry": "games/Elephant%20Quest/game.swf",
+      "cover": "games/Elephant%20Quest/cover.jpg",
+      "year": 2009,
+      "genre": "Платформер",
+      "author": "Jay Armstrong",
+      "description": "Слон-исследователь с пушкой ищет приключения в больших пещерах.",
+      "icon": "🐘",
+      "colors": [
+        "#ffb74d",
+        "#4e342e"
+      ],
+      "featured": false
+    },
+    {
       "id": "epic-battle-fantasy",
       "title": "Epic Battle Fantasy",
       "folder": "Epic Battle Fantasy",
@@ -214,6 +538,24 @@
       "colors": [
         "#5c6bc0",
         "#283593"
+      ],
+      "featured": false
+    },
+    {
+      "id": "exit-path",
+      "title": "Exit Path",
+      "folder": "Exit Path",
+      "type": "swf",
+      "entry": "games/Exit%20Path/game.swf",
+      "cover": "games/Exit%20Path/cover.jpg",
+      "year": 2009,
+      "genre": "Платформер",
+      "author": "Armor Games",
+      "description": "Быстрый платформер-паркур: доберитесь до выхода по стенам и потолкам.",
+      "icon": "🏃",
+      "colors": [
+        "#90a4ae",
+        "#263238"
       ],
       "featured": false
     },
@@ -236,6 +578,114 @@
       "featured": false
     },
     {
+      "id": "fireboy-and-watergirl-the-crystal-temple",
+      "title": "Fireboy and Watergirl: The Crystal Temple",
+      "folder": "Fireboy and Watergirl - The Crystal Temple",
+      "type": "swf",
+      "entry": "games/Fireboy%20and%20Watergirl%20-%20The%20Crystal%20Temple/game.swf",
+      "cover": "games/Fireboy%20and%20Watergirl%20-%20The%20Crystal%20Temple/cover.jpg",
+      "year": 2010,
+      "genre": "Головоломка",
+      "author": "Oslo Albet",
+      "description": "Третья часть головоломки: кристаллы, лифты и кооператив за одним компьютером.",
+      "icon": "🔥",
+      "colors": [
+        "#ff7043",
+        "#7e57c2"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fireboy-and-watergirl-the-light-temple",
+      "title": "Fireboy and Watergirl: The Light Temple",
+      "folder": "Fireboy and Watergirl - The Light Temple",
+      "type": "swf",
+      "entry": "games/Fireboy%20and%20Watergirl%20-%20The%20Light%20Temple/game.swf",
+      "cover": "games/Fireboy%20and%20Watergirl%20-%20The%20Light%20Temple/cover.jpg",
+      "year": 2010,
+      "genre": "Головоломка",
+      "author": "Oslo Albet",
+      "description": "Второе приключение Огня и Воды: Храм Света, зеркала и лучи.",
+      "icon": "🔥",
+      "colors": [
+        "#ff7043",
+        "#ffd54f"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fish-tales",
+      "title": "Fish Tales",
+      "folder": "Fish Tales",
+      "type": "swf",
+      "entry": "games/Fish%20Tales/game.swf",
+      "cover": "games/Fish%20Tales/cover.jpg",
+      "year": 2007,
+      "genre": "Головоломка",
+      "author": "Big Fish Games",
+      "description": "Классика Big Fish: соединяйте одинаковых рыбок и очищайте аквариум.",
+      "icon": "🐟",
+      "colors": [
+        "#4dd0e1",
+        "#00695c"
+      ],
+      "featured": false
+    },
+    {
+      "id": "flappy-bird",
+      "title": "Flappy Bird",
+      "folder": "Flappy Bird",
+      "type": "swf",
+      "entry": "games/Flappy%20Bird/game.swf",
+      "cover": "games/Flappy%20Bird/cover.jpg",
+      "year": 2013,
+      "genre": "Аркада",
+      "author": "Dong Nguyen",
+      "description": "Он просто летит, а мы кликаем. Не задевайте трубы.",
+      "icon": "🐤",
+      "colors": [
+        "#8bc34a",
+        "#01579b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fragger",
+      "title": "Fragger",
+      "folder": "Fragger",
+      "type": "swf",
+      "entry": "games/Fragger/game.swf",
+      "cover": "games/Fragger/cover.jpg",
+      "year": 2010,
+      "genre": "Физика",
+      "author": "Miniclip",
+      "description": "Бросайте гранаты и уничтожайте солдат, не задев заложников.",
+      "icon": "💣",
+      "colors": [
+        "#8bc34a",
+        "#33691e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "frogger",
+      "title": "Frogger",
+      "folder": "Frogger",
+      "type": "swf",
+      "entry": "games/Frogger/game.swf",
+      "cover": "games/Frogger/cover.jpg",
+      "year": 2007,
+      "genre": "Аркада",
+      "author": "Konami",
+      "description": "Переведите лягушку через дорогу и реку в классической аркаде.",
+      "icon": "🐸",
+      "colors": [
+        "#8bc34a",
+        "#1b5e20"
+      ],
+      "featured": false
+    },
+    {
       "id": "gemcraft",
       "title": "GemCraft",
       "folder": "GemCraft",
@@ -254,6 +704,24 @@
       "featured": false
     },
     {
+      "id": "gravity-duck",
+      "title": "Gravity Duck",
+      "folder": "Gravity Duck",
+      "type": "swf",
+      "entry": "games/Gravity%20Duck/game.swf",
+      "cover": "games/Gravity%20Duck/cover.jpg",
+      "year": 2010,
+      "genre": "Головоломка",
+      "author": "Ravenous Games",
+      "description": "Утёнок переворачивает гравитацию, чтобы собрать золотые яйца.",
+      "icon": "🦆",
+      "colors": [
+        "#ffd54f",
+        "#1b5e20"
+      ],
+      "featured": false
+    },
+    {
       "id": "happy-wheels",
       "title": "Happy Wheels",
       "folder": "Happy Wheels",
@@ -268,6 +736,60 @@
       "colors": [
         "#ffb74d",
         "#d84315"
+      ],
+      "featured": false
+    },
+    {
+      "id": "haunt-the-house",
+      "title": "Haunt the House",
+      "folder": "Haunt the House",
+      "type": "swf",
+      "entry": "games/Haunt%20the%20House/game.swf",
+      "cover": "games/Haunt%20the%20House/cover.jpg",
+      "year": 2010,
+      "genre": "Аркада",
+      "author": "Morusque",
+      "description": "Вселитесь в предметы и напугайте жильцов, чтобы они ушли из дома.",
+      "icon": "👻",
+      "colors": [
+        "#7e57c2",
+        "#1a1a2e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hobo",
+      "title": "Hobo",
+      "folder": "Hobo",
+      "type": "swf",
+      "entry": "games/Hobo/game.swf",
+      "cover": "games/Hobo/cover.jpg",
+      "year": 2007,
+      "genre": "Экшен",
+      "author": "SeethingSwarm",
+      "description": "Бездомный боец выходит на улицы: комбо-удары, бои и абсурдные ситуации.",
+      "icon": "🥊",
+      "colors": [
+        "#a1887f",
+        "#3e2723"
+      ],
+      "featured": false
+    },
+    {
+      "id": "hobo-2",
+      "title": "Hobo 2",
+      "folder": "Hobo 2",
+      "type": "swf",
+      "entry": "games/Hobo%202/game.swf",
+      "cover": "games/Hobo%202/cover.jpg",
+      "year": 2008,
+      "genre": "Экшен",
+      "author": "SeethingSwarm",
+      "description": "Продолжение драчливого бродяги: новые враги и ещё больше хаоса.",
+      "icon": "🥊",
+      "colors": [
+        "#bcaaa4",
+        "#4e342e"
       ],
       "featured": false
     },
@@ -308,6 +830,42 @@
       "featured": false
     },
     {
+      "id": "learn-to-fly",
+      "title": "Learn to Fly",
+      "folder": "Learn to Fly",
+      "type": "swf",
+      "entry": "games/Learn%20to%20Fly/game.swf",
+      "cover": "games/Learn%20to%20Fly/cover.jpg",
+      "year": 2009,
+      "genre": "Физика",
+      "author": "Light Bringer Games",
+      "description": "Помогите пингвину научиться летать: покупайте ускорители, крылья и топливо.",
+      "icon": "🐧",
+      "colors": [
+        "#81d4fa",
+        "#0d47a1"
+      ],
+      "featured": false
+    },
+    {
+      "id": "learn-to-fly-3",
+      "title": "Learn to Fly 3",
+      "folder": "Learn to Fly 3",
+      "type": "swf",
+      "entry": "games/Learn%20to%20Fly%203/game.swf",
+      "cover": "games/Learn%20to%20Fly%203/cover.jpg",
+      "year": 2016,
+      "genre": "Физика",
+      "author": "Light Bringer Games",
+      "description": "Пингвин отправляется в космос: апгрейды, режимы и далёкие планеты.",
+      "icon": "🐧",
+      "colors": [
+        "#b3e5fc",
+        "#1565c0"
+      ],
+      "featured": false
+    },
+    {
       "id": "line-rider",
       "title": "Line Rider",
       "folder": "Line Rider",
@@ -322,6 +880,96 @@
       "colors": [
         "#4dd0e1",
         "#01579b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "madness-interactive",
+      "title": "Madness Interactive",
+      "folder": "Madness Interactive",
+      "type": "swf",
+      "entry": "games/Madness%20Interactive/game.swf",
+      "cover": "games/Madness%20Interactive/cover.jpg",
+      "year": 2003,
+      "genre": "Шутер",
+      "author": "Krinkels",
+      "description": "Легендарная физика по мотивам Madness Combat: бегайте, стреляйте и уклоняйтесь.",
+      "icon": "🔫",
+      "colors": [
+        "#bdbdbd",
+        "#212121"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mario-kart-flash",
+      "title": "Mario Kart Flash",
+      "folder": "Mario Kart Flash",
+      "type": "swf",
+      "entry": "games/Mario%20Kart%20Flash/game.swf",
+      "cover": "games/Mario%20Kart%20Flash/cover.jpg",
+      "year": 2008,
+      "genre": "Гонки",
+      "author": "BunnyMuffins",
+      "description": "Фанатские гонки по мотивам Mario Kart: трассы, соперники и хаос на поворотах.",
+      "icon": "🏎️",
+      "colors": [
+        "#e53935",
+        "#1565c0"
+      ],
+      "featured": false
+    },
+    {
+      "id": "minecraft-tower-defense",
+      "title": "Minecraft Tower Defense",
+      "folder": "Minecraft Tower Defense",
+      "type": "swf",
+      "entry": "games/Minecraft%20Tower%20Defense/game.swf",
+      "cover": "games/Minecraft%20Tower%20Defense/cover.jpg",
+      "year": 2011,
+      "genre": "Tower Defense",
+      "author": "Krinios",
+      "description": "Башенная защита по мотивам Minecraft: ставьте блоки и отражайте волны.",
+      "icon": "⛏️",
+      "colors": [
+        "#8bc34a",
+        "#33691e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "minecraft-tower-defense-2",
+      "title": "Minecraft Tower Defense 2",
+      "folder": "Minecraft Tower Defense 2",
+      "type": "swf",
+      "entry": "games/Minecraft%20Tower%20Defense%202/game.swf",
+      "cover": "games/Minecraft%20Tower%20Defense%202/cover.jpg",
+      "year": 2012,
+      "genre": "Tower Defense",
+      "author": "Krinios",
+      "description": "Вторая часть кубической защиты: новые башни, враги и карты.",
+      "icon": "⛏️",
+      "colors": [
+        "#9ccc65",
+        "#1b5e20"
+      ],
+      "featured": false
+    },
+    {
+      "id": "missile-game-3d",
+      "title": "Missile Game 3D",
+      "folder": "Missile Game 3D",
+      "type": "swf",
+      "entry": "games/Missile%20Game%203D/game.swf",
+      "cover": "games/Missile%20Game%203D/cover.jpg",
+      "year": 2008,
+      "genre": "Аркада",
+      "author": "IriySoft",
+      "description": "Управляйте ракетой в туннеле и уклоняйтесь от препятствий.",
+      "icon": "🚀",
+      "colors": [
+        "#4dd0e1",
+        "#263238"
       ],
       "featured": false
     },
@@ -344,6 +992,24 @@
       "featured": false
     },
     {
+      "id": "moto-x3m",
+      "title": "Moto X3M",
+      "folder": "Moto X3M",
+      "type": "swf",
+      "entry": "games/Moto%20X3M/game.swf",
+      "cover": "games/Moto%20X3M/cover.jpg",
+      "year": 2016,
+      "genre": "Гонки",
+      "author": "MadPuffers",
+      "description": "Гонки на мотоцикле по смертельным трассам: преодолейте все уровни.",
+      "icon": "🏍️",
+      "colors": [
+        "#ff8a65",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
       "id": "n",
       "title": "N",
       "folder": "N",
@@ -362,6 +1028,114 @@
       "featured": false
     },
     {
+      "id": "nanaca-crash",
+      "title": "Nanaca Crash",
+      "folder": "Nanaca Crash",
+      "type": "swf",
+      "entry": "games/Nanaca%20Crash/game.swf",
+      "cover": "games/Nanaca%20Crash/cover.jpg",
+      "year": 2004,
+      "genre": "Аркада",
+      "author": "NMK",
+      "description": "Японская аркада: запустите велосипедиста в полёт и побейте рекорд дальности.",
+      "icon": "🚴",
+      "colors": [
+        "#81c784",
+        "#1b5e20"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pacman",
+      "title": "Pacman",
+      "folder": "Pacman",
+      "type": "swf",
+      "entry": "games/Pacman/game.swf",
+      "cover": "games/Pacman/cover.jpg",
+      "year": 2007,
+      "genre": "Аркада",
+      "author": "Namco",
+      "description": "Классический Pac-Man в браузере: собирайте точки и убегайте от призраков.",
+      "icon": "🟡",
+      "colors": [
+        "#ffd54f",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pandemic-2",
+      "title": "Pandemic 2",
+      "folder": "Pandemic 2",
+      "type": "swf",
+      "entry": "games/Pandemic%202/game.swf",
+      "cover": "games/Pandemic%202/cover.jpg",
+      "year": 2008,
+      "genre": "Стратегия",
+      "author": "Dark Realm Studios",
+      "description": "Распространите инфекцию по миру раньше, чем учёные найдут лекарство.",
+      "icon": "🦠",
+      "colors": [
+        "#66bb6a",
+        "#1b5e20"
+      ],
+      "featured": false
+    },
+    {
+      "id": "papa-s-burgeria",
+      "title": "Papa's Burgeria",
+      "folder": "Papa's Burgeria",
+      "type": "swf",
+      "entry": "games/Papa's%20Burgeria/game.swf",
+      "cover": "games/Papa's%20Burgeria/cover.jpg",
+      "year": 2010,
+      "genre": "Симулятор",
+      "author": "Flipline Studios",
+      "description": "Жарьте котлеты, собирайте бургеры и зарабатывайте чаевые.",
+      "icon": "🍔",
+      "colors": [
+        "#ffb74d",
+        "#bf360c"
+      ],
+      "featured": false
+    },
+    {
+      "id": "papa-s-donuteria",
+      "title": "Papa's Donuteria",
+      "folder": "Papa's Donuteria",
+      "type": "swf",
+      "entry": "games/Papa's%20Donuteria/game.swf",
+      "cover": "games/Papa's%20Donuteria/cover.jpg",
+      "year": 2014,
+      "genre": "Симулятор",
+      "author": "Flipline Studios",
+      "description": "Жарьте пончики, глазируйте и украшайте их как в лучшей пекарне.",
+      "icon": "🍩",
+      "colors": [
+        "#f48fb1",
+        "#880e4f"
+      ],
+      "featured": false
+    },
+    {
+      "id": "papa-s-freezeria",
+      "title": "Papa's Freezeria",
+      "folder": "Papa's Freezeria",
+      "type": "swf",
+      "entry": "games/Papa's%20Freezeria/game.swf",
+      "cover": "games/Papa's%20Freezeria/cover.jpg",
+      "year": 2011,
+      "genre": "Симулятор",
+      "author": "Flipline Studios",
+      "description": "Готовьте мороженое и молочные коктейли для посетителей пляжного кафе.",
+      "icon": "🍨",
+      "colors": [
+        "#4fc3f7",
+        "#0277bd"
+      ],
+      "featured": false
+    },
+    {
       "id": "papa-s-pizzeria",
       "title": "Papa's Pizzeria",
       "folder": "Papa's Pizzeria",
@@ -376,6 +1150,132 @@
       "colors": [
         "#ef5350",
         "#6a1b9a"
+      ],
+      "featured": false
+    },
+    {
+      "id": "papa-s-scooperia",
+      "title": "Papa's Scooperia",
+      "folder": "Papa's Scooperia",
+      "type": "swf",
+      "entry": "games/Papa's%20Scooperia/game.swf",
+      "cover": "games/Papa's%20Scooperia/cover.jpg",
+      "year": 2016,
+      "genre": "Симулятор",
+      "author": "Flipline Studios",
+      "description": "Печенье с мороженым: выбирайте тесто, шарики и топпинги.",
+      "icon": "🍪",
+      "colors": [
+        "#f06292",
+        "#4e342e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "papa-s-taco-mia",
+      "title": "Papa's Taco Mia",
+      "folder": "Papa's Taco Mia",
+      "type": "swf",
+      "entry": "games/Papa's%20Taco%20Mia/game.swf",
+      "cover": "games/Papa's%20Taco%20Mia/cover.jpg",
+      "year": 2011,
+      "genre": "Симулятор",
+      "author": "Flipline Studios",
+      "description": "Готовьте тако по заказам: мясо, соусы и начинка.",
+      "icon": "🌮",
+      "colors": [
+        "#aed581",
+        "#33691e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "papa-s-wingeria",
+      "title": "Papa's Wingeria",
+      "folder": "Papa's Wingeria",
+      "type": "swf",
+      "entry": "games/Papa's%20Wingeria/game.swf",
+      "cover": "games/Papa's%20Wingeria/cover.jpg",
+      "year": 2012,
+      "genre": "Симулятор",
+      "author": "Flipline Studios",
+      "description": "Жарьте крылышки, смешивайте соусы и обслуживайте посетителей.",
+      "icon": "🍗",
+      "colors": [
+        "#ff8a65",
+        "#6a1b9a"
+      ],
+      "featured": false
+    },
+    {
+      "id": "penguin-diner",
+      "title": "Penguin Diner",
+      "folder": "Penguin Diner",
+      "type": "swf",
+      "entry": "games/Penguin%20Diner/game.swf",
+      "cover": "games/Penguin%20Diner/cover.jpg",
+      "year": 2007,
+      "genre": "Симулятор",
+      "author": "BigDoodleArcade",
+      "description": "Помогите пингвину обслуживать посетителей кафе в ледяной Антарктиде.",
+      "icon": "🐧",
+      "colors": [
+        "#4fc3f7",
+        "#01579b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pocket-fighter-nova",
+      "title": "Pocket Fighter Nova",
+      "folder": "Pocket Fighter Nova",
+      "type": "swf",
+      "entry": "games/Pocket%20Fighter%20Nova/game.swf",
+      "cover": "games/Pocket%20Fighter%20Nova/cover.jpg",
+      "year": 2009,
+      "genre": "Экшен",
+      "author": "IriySoft",
+      "description": "Аниме-файтинг с быстрыми комбо и несколькими бойцами.",
+      "icon": "🥋",
+      "colors": [
+        "#ff7043",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pokemon-tower-defense",
+      "title": "Pokemon Tower Defense",
+      "folder": "Pokemon Tower Defense",
+      "type": "swf",
+      "entry": "games/Pokemon%20Tower%20Defense/game.swf",
+      "cover": "games/Pokemon%20Tower%20Defense/cover.jpg",
+      "year": 2011,
+      "genre": "Tower Defense",
+      "author": "Louissi",
+      "description": "Ставьте покемонов на пути врагов и прокачивайте их в боях.",
+      "icon": "⚡",
+      "colors": [
+        "#ffca28",
+        "#c62828"
+      ],
+      "featured": false
+    },
+    {
+      "id": "pokemon-tower-defense-2",
+      "title": "Pokemon Tower Defense 2",
+      "folder": "Pokemon Tower Defense 2",
+      "type": "swf",
+      "entry": "games/Pokemon%20Tower%20Defense%202/game.swf",
+      "cover": "games/Pokemon%20Tower%20Defense%202/cover.jpg",
+      "year": 2012,
+      "genre": "Tower Defense",
+      "author": "Louissi",
+      "description": "Продолжение поке-защиты: новые регионы, покемоны и эволюции.",
+      "icon": "⚡",
+      "colors": [
+        "#ffd54f",
+        "#ad1457"
       ],
       "featured": false
     },
@@ -416,6 +1316,78 @@
       "featured": false
     },
     {
+      "id": "raft-wars",
+      "title": "Raft Wars",
+      "folder": "Raft Wars",
+      "type": "swf",
+      "entry": "games/Raft%20Wars/game.swf",
+      "cover": "games/Raft%20Wars/cover.jpg",
+      "year": 2008,
+      "genre": "Стратегия",
+      "author": "Martijn Kunst",
+      "description": "Защищайте плот от пиратов: стреляйте из рогатки и топите вражеские корабли.",
+      "icon": "🏴‍☠️",
+      "colors": [
+        "#4fc3f7",
+        "#6d4c41"
+      ],
+      "featured": false
+    },
+    {
+      "id": "raft-wars-2",
+      "title": "Raft Wars 2",
+      "folder": "Raft Wars 2",
+      "type": "swf",
+      "entry": "games/Raft%20Wars%202/game.swf",
+      "cover": "games/Raft%20Wars%202/cover.jpg",
+      "year": 2012,
+      "genre": "Стратегия",
+      "author": "Martijn Kunst",
+      "description": "Продолжение битв на плотах: новые уровни и оружие.",
+      "icon": "🏴‍☠️",
+      "colors": [
+        "#29b6f6",
+        "#3e2723"
+      ],
+      "featured": false
+    },
+    {
+      "id": "raze",
+      "title": "Raze",
+      "folder": "Raze",
+      "type": "swf",
+      "entry": "games/Raze/game.swf",
+      "cover": "games/Raze/cover.jpg",
+      "year": 2008,
+      "genre": "Шутер",
+      "author": "Armor Games",
+      "description": "Стильный платформер-шутер с двумя героями и множеством стволов.",
+      "icon": "🎯",
+      "colors": [
+        "#ef5350",
+        "#37474f"
+      ],
+      "featured": false
+    },
+    {
+      "id": "raze-2",
+      "title": "Raze 2",
+      "folder": "Raze 2",
+      "type": "swf",
+      "entry": "games/Raze%202/game.swf",
+      "cover": "games/Raze%202/cover.jpg",
+      "year": 2009,
+      "genre": "Шутер",
+      "author": "Armor Games",
+      "description": "Больше оружия, брони и врагов во второй части серии Raze.",
+      "icon": "🎯",
+      "colors": [
+        "#ff7043",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
       "id": "riddle-school",
       "title": "Riddle School",
       "folder": "Riddle School",
@@ -430,6 +1402,78 @@
       "colors": [
         "#4fc3f7",
         "#0277bd"
+      ],
+      "featured": false
+    },
+    {
+      "id": "riddle-school-2",
+      "title": "Riddle School 2",
+      "folder": "Riddle School 2",
+      "type": "swf",
+      "entry": "games/Riddle%20School%202/game.swf",
+      "cover": "games/Riddle%20School%202/cover.jpg",
+      "year": 2007,
+      "genre": "Квест",
+      "author": "Jonochrome",
+      "description": "Фил снова сбегает из школы: новые учителя, новые загадки и абсурдный юмор.",
+      "icon": "🚪",
+      "colors": [
+        "#4fc3f7",
+        "#01579b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "riddle-school-3",
+      "title": "Riddle School 3",
+      "folder": "Riddle School 3",
+      "type": "swf",
+      "entry": "games/Riddle%20School%203/game.swf",
+      "cover": "games/Riddle%20School%203/cover.jpg",
+      "year": 2008,
+      "genre": "Квест",
+      "author": "Jonochrome",
+      "description": "Третья часть приключений Фила: побег из класса превращается в нечто большее.",
+      "icon": "🚪",
+      "colors": [
+        "#4dd0e1",
+        "#006064"
+      ],
+      "featured": false
+    },
+    {
+      "id": "riddle-school-4",
+      "title": "Riddle School 4",
+      "folder": "Riddle School 4",
+      "type": "swf",
+      "entry": "games/Riddle%20School%204/game.swf",
+      "cover": "games/Riddle%20School%204/cover.jpg",
+      "year": 2009,
+      "genre": "Квест",
+      "author": "Jonochrome",
+      "description": "Фил с друзьями пытается покинуть школу раз и навсегда.",
+      "icon": "🚪",
+      "colors": [
+        "#81d4fa",
+        "#0277bd"
+      ],
+      "featured": false
+    },
+    {
+      "id": "riddle-school-5",
+      "title": "Riddle School 5",
+      "folder": "Riddle School 5",
+      "type": "swf",
+      "entry": "games/Riddle%20School%205/game.swf",
+      "cover": "games/Riddle%20School%205/cover.jpg",
+      "year": 2010,
+      "genre": "Квест",
+      "author": "Jonochrome",
+      "description": "Финал серии: загадки становятся страннее, а побег — важнее.",
+      "icon": "🚪",
+      "colors": [
+        "#90caf9",
+        "#1565c0"
       ],
       "featured": false
     },
@@ -452,6 +1496,24 @@
       "featured": false
     },
     {
+      "id": "scary-maze",
+      "title": "Scary Maze",
+      "folder": "Scary Maze",
+      "type": "swf",
+      "entry": "games/Scary%20Maze/game.swf",
+      "cover": "games/Scary%20Maze/cover.jpg",
+      "year": 2004,
+      "genre": "Аркада",
+      "author": "Jeremy Winterrowd",
+      "description": "Тот самый лабиринт, который все помнят. Проведите курсор до конца.",
+      "icon": "😱",
+      "colors": [
+        "#78909c",
+        "#111111"
+      ],
+      "featured": false
+    },
+    {
       "id": "shift",
       "title": "Shift",
       "folder": "Shift",
@@ -466,6 +1528,114 @@
       "colors": [
         "#bdbdbd",
         "#212121"
+      ],
+      "featured": false
+    },
+    {
+      "id": "shift-2",
+      "title": "Shift 2",
+      "folder": "Shift 2",
+      "type": "swf",
+      "entry": "games/Shift%202/game.swf",
+      "cover": "games/Shift%202/cover.jpg",
+      "year": 2008,
+      "genre": "Головоломка",
+      "author": "Armor Games",
+      "description": "Переворачивайте мир клавишей Shift и ищите выход из чёрно-белого лабиринта.",
+      "icon": "⬛",
+      "colors": [
+        "#bdbdbd",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
+      "id": "shift-3",
+      "title": "Shift 3",
+      "folder": "Shift 3",
+      "type": "swf",
+      "entry": "games/Shift%203/game.swf",
+      "cover": "games/Shift%203/cover.jpg",
+      "year": 2009,
+      "genre": "Головоломка",
+      "author": "Armor Games",
+      "description": "Третья часть головоломки: новые механики и ещё более хитрые уровни.",
+      "icon": "⬛",
+      "colors": [
+        "#cfd8dc",
+        "#37474f"
+      ],
+      "featured": false
+    },
+    {
+      "id": "shift-4",
+      "title": "Shift 4",
+      "folder": "Shift 4",
+      "type": "swf",
+      "entry": "games/Shift%204/game.swf",
+      "cover": "games/Shift%204/cover.jpg",
+      "year": 2010,
+      "genre": "Головоломка",
+      "author": "Armor Games",
+      "description": "Прыгайте между измерениями и спасайте напарника в финале серии.",
+      "icon": "⬛",
+      "colors": [
+        "#eceff1",
+        "#455a64"
+      ],
+      "featured": false
+    },
+    {
+      "id": "shopping-cart-hero",
+      "title": "Shopping Cart Hero",
+      "folder": "Shopping Cart Hero",
+      "type": "swf",
+      "entry": "games/Shopping%20Cart%20Hero/game.swf",
+      "cover": "games/Shopping%20Cart%20Hero/cover.jpg",
+      "year": 2009,
+      "genre": "Физика",
+      "author": "MonkeyWantBanana",
+      "description": "Разгоняйте тележку из супермаркета и прыгайте как можно дальше.",
+      "icon": "🛒",
+      "colors": [
+        "#ffb74d",
+        "#e65100"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sonny",
+      "title": "Sonny",
+      "folder": "Sonny",
+      "type": "swf",
+      "entry": "games/Sonny/game.swf",
+      "cover": "games/Sonny/cover.jpg",
+      "year": 2007,
+      "genre": "RPG",
+      "author": "Armor Games",
+      "description": "Пошаговая RPG про зомби: прокачка, способности и бои за выживание.",
+      "icon": "🧟",
+      "colors": [
+        "#78909c",
+        "#1c262b"
+      ],
+      "featured": false
+    },
+    {
+      "id": "steambirds",
+      "title": "Steambirds",
+      "folder": "Steambirds",
+      "type": "swf",
+      "entry": "games/Steambirds/game.swf",
+      "cover": "games/Steambirds/cover.jpg",
+      "year": 2010,
+      "genre": "Стратегия",
+      "author": "Spry Fox",
+      "description": "Пошаговые воздушные бои на самолётах: планируйте манёвры и сбивайте врагов.",
+      "icon": "✈️",
+      "colors": [
+        "#90a4ae",
+        "#37474f"
       ],
       "featured": false
     },
@@ -488,6 +1658,24 @@
       "featured": false
     },
     {
+      "id": "storm-the-house",
+      "title": "Storm the House",
+      "folder": "Storm the House",
+      "type": "swf",
+      "entry": "games/Storm%20the%20House/game.swf",
+      "cover": "games/Storm%20the%20House/cover.jpg",
+      "year": 2006,
+      "genre": "Шутер",
+      "author": "Armor Games",
+      "description": "Защищайте дом от орд врагов: стреляйте, покупайте оружие и держитесь.",
+      "icon": "🏠",
+      "colors": [
+        "#8d6e63",
+        "#212121"
+      ],
+      "featured": false
+    },
+    {
       "id": "strike-force-heroes",
       "title": "Strike Force Heroes",
       "folder": "Strike Force Heroes",
@@ -502,6 +1690,42 @@
       "colors": [
         "#ff8a65",
         "#4e342e"
+      ],
+      "featured": false
+    },
+    {
+      "id": "strike-force-kitty",
+      "title": "Strike Force Kitty",
+      "folder": "Strike Force Kitty",
+      "type": "swf",
+      "entry": "games/Strike%20Force%20Kitty/game.swf",
+      "cover": "games/Strike%20Force%20Kitty/cover.jpg",
+      "year": 2012,
+      "genre": "Экшен",
+      "author": "Deqaf Studio",
+      "description": "Отряд котов сражается с собаками и собирает костюмы для прокачки.",
+      "icon": "🐱",
+      "colors": [
+        "#ffb74d",
+        "#ad1457"
+      ],
+      "featured": false
+    },
+    {
+      "id": "sugar-sugar",
+      "title": "Sugar, Sugar",
+      "folder": "Sugar, Sugar",
+      "type": "swf",
+      "entry": "games/Sugar%2C%20Sugar/game.swf",
+      "cover": "games/Sugar%2C%20Sugar/cover.jpg",
+      "year": 2009,
+      "genre": "Головоломка",
+      "author": "Bart Bonte",
+      "description": "Рисуйте линии и направляйте сахарные шарики в чашку.",
+      "icon": "🍬",
+      "colors": [
+        "#f06292",
+        "#880e4f"
       ],
       "featured": false
     },
@@ -524,6 +1748,96 @@
       "featured": false
     },
     {
+      "id": "super-mario-combat",
+      "title": "Super Mario Combat",
+      "folder": "Super Mario Combat",
+      "type": "swf",
+      "entry": "games/Super%20Mario%20Combat/game.swf",
+      "cover": "games/Super%20Mario%20Combat/cover.jpg",
+      "year": 2009,
+      "genre": "Экшен",
+      "author": "D-SuN",
+      "description": "Марио против всех врагов Грибного королевства: удары, фаерболы и боссы.",
+      "icon": "🍄",
+      "colors": [
+        "#e53935",
+        "#283593"
+      ],
+      "featured": false
+    },
+    {
+      "id": "super-mario-flash-2",
+      "title": "Super Mario Flash 2",
+      "folder": "Super Mario Flash 2",
+      "type": "swf",
+      "entry": "games/Super%20Mario%20Flash%202/game.swf",
+      "cover": "games/Super%20Mario%20Flash%202/cover.jpg",
+      "year": 2010,
+      "genre": "Платформер",
+      "author": "Pouetpu Games",
+      "description": "Фанатский Марио с редактором уровней и множеством миров.",
+      "icon": "🍄",
+      "colors": [
+        "#e53935",
+        "#1565c0"
+      ],
+      "featured": false
+    },
+    {
+      "id": "super-mario-world-flash",
+      "title": "Super Mario World Flash",
+      "folder": "Super Mario World Flash",
+      "type": "swf",
+      "entry": "games/Super%20Mario%20World%20Flash/game.swf",
+      "cover": "games/Super%20Mario%20World%20Flash/cover.jpg",
+      "year": 2009,
+      "genre": "Платформер",
+      "author": "Pouetpu Games",
+      "description": "Флеш-версия классического Марио World с картой мира и секретами.",
+      "icon": "🍄",
+      "colors": [
+        "#e53935",
+        "#2e7d32"
+      ],
+      "featured": false
+    },
+    {
+      "id": "super-meat-boy",
+      "title": "Super Meat Boy",
+      "folder": "Super Meat Boy",
+      "type": "swf",
+      "entry": "games/Super%20Meat%20Boy/game.swf",
+      "cover": "games/Super%20Meat%20Boy/cover.jpg",
+      "year": 2011,
+      "genre": "Платформер",
+      "author": "Team Meat",
+      "description": "Флеш-версия хардкорного платформера: прыгайте по стенам и не касайтесь соли.",
+      "icon": "🥩",
+      "colors": [
+        "#ef5350",
+        "#212121"
+      ],
+      "featured": false
+    },
+    {
+      "id": "super-smash-flash",
+      "title": "Super Smash Flash",
+      "folder": "Super Smash Flash",
+      "type": "swf",
+      "entry": "games/Super%20Smash%20Flash/game.swf",
+      "cover": "games/Super%20Smash%20Flash/cover.jpg",
+      "year": 2006,
+      "genre": "Экшен",
+      "author": "McLeodGaming",
+      "description": "Флеш-версия Smash Bros: любимые герои и бои на одной арене.",
+      "icon": "🥊",
+      "colors": [
+        "#ff7043",
+        "#283593"
+      ],
+      "featured": false
+    },
+    {
       "id": "swords-and-sandals-2",
       "title": "Swords and Sandals 2",
       "folder": "Swords and Sandals 2",
@@ -534,6 +1848,24 @@
       "genre": "RPG",
       "author": "Oliver Joyce",
       "description": "Создайте гладиатора, прокачайте его и победите на арене Императора.",
+      "icon": "🗡️",
+      "colors": [
+        "#ffb300",
+        "#5d4037"
+      ],
+      "featured": false
+    },
+    {
+      "id": "swords-and-sandals-3",
+      "title": "Swords and Sandals 3",
+      "folder": "Swords and Sandals 3",
+      "type": "swf",
+      "entry": "games/Swords%20and%20Sandals%203/game.swf",
+      "cover": "games/Swords%20and%20Sandals%203/cover.jpg",
+      "year": 2009,
+      "genre": "RPG",
+      "author": "Oliver Joyce",
+      "description": "Гладиатор возвращается: турниры, заклинания и пошаговые битвы.",
       "icon": "🗡️",
       "colors": [
         "#ffb300",
@@ -560,6 +1892,42 @@
       "featured": false
     },
     {
+      "id": "the-fancy-pants-adventure-2",
+      "title": "The Fancy Pants Adventure 2",
+      "folder": "The Fancy Pants Adventure 2",
+      "type": "swf",
+      "entry": "games/The%20Fancy%20Pants%20Adventure%202/game.swf",
+      "cover": "games/The%20Fancy%20Pants%20Adventure%202/cover.jpg",
+      "year": 2008,
+      "genre": "Платформер",
+      "author": "Brad Borne",
+      "description": "Человек в штанах возвращается: больше уровней, врагов и плавных скольжений.",
+      "icon": "👖",
+      "colors": [
+        "#4fc3f7",
+        "#283593"
+      ],
+      "featured": false
+    },
+    {
+      "id": "the-fancy-pants-adventure-3",
+      "title": "The Fancy Pants Adventure 3",
+      "folder": "The Fancy Pants Adventure 3",
+      "type": "swf",
+      "entry": "games/The%20Fancy%20Pants%20Adventure%203/game.swf",
+      "cover": "games/The%20Fancy%20Pants%20Adventure%203/cover.jpg",
+      "year": 2010,
+      "genre": "Платформер",
+      "author": "Brad Borne",
+      "description": "Третья часть знаменитого платформера с новыми трюками и боссами.",
+      "icon": "👖",
+      "colors": [
+        "#29b6f6",
+        "#1a237e"
+      ],
+      "featured": false
+    },
+    {
       "id": "the-impossible-quiz",
       "title": "The Impossible Quiz",
       "folder": "The Impossible Quiz",
@@ -578,6 +1946,24 @@
       "featured": false
     },
     {
+      "id": "the-impossible-quiz-2",
+      "title": "The Impossible Quiz 2",
+      "folder": "The Impossible Quiz 2",
+      "type": "swf",
+      "entry": "games/The%20Impossible%20Quiz%202/game.swf",
+      "cover": "games/The%20Impossible%20Quiz%202/cover.jpg",
+      "year": 2011,
+      "genre": "Головоломка",
+      "author": "Splapp-me-do",
+      "description": "Ещё больше невозможных вопросов, у которых нет логичных ответов.",
+      "icon": "❓",
+      "colors": [
+        "#ffee58",
+        "#ef6c00"
+      ],
+      "featured": false
+    },
+    {
       "id": "the-last-stand",
       "title": "The Last Stand",
       "folder": "The Last Stand",
@@ -588,6 +1974,24 @@
       "genre": "Экшен",
       "author": "ConArtists",
       "description": "Отбивайтесь от зомби днём, ищите припасы ночью и доберитесь до эвакуации.",
+      "icon": "🧟",
+      "colors": [
+        "#8bc34a",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
+      "id": "the-last-stand-2",
+      "title": "The Last Stand 2",
+      "folder": "The Last Stand 2",
+      "type": "swf",
+      "entry": "games/The%20Last%20Stand%202/game.swf",
+      "cover": "games/The%20Last%20Stand%202/cover.jpg",
+      "year": 2008,
+      "genre": "Экшен",
+      "author": "ConArtists",
+      "description": "Доберитесь до города Уоррентон, отстреливаясь от зомби и собирая припасы.",
       "icon": "🧟",
       "colors": [
         "#8bc34a",
@@ -614,6 +2018,24 @@
       "featured": false
     },
     {
+      "id": "the-world-s-hardest-game-2",
+      "title": "The World's Hardest Game 2",
+      "folder": "The World's Hardest Game 2",
+      "type": "swf",
+      "entry": "games/The%20World's%20Hardest%20Game%202/game.swf",
+      "cover": "games/The%20World's%20Hardest%20Game%202/cover.jpg",
+      "year": 2010,
+      "genre": "Аркада",
+      "author": "Stephen Critoph",
+      "description": "Красный квадрат снова против синих шаров: 50 новых жестоких уровней.",
+      "icon": "🟥",
+      "colors": [
+        "#e53935",
+        "#212121"
+      ],
+      "featured": false
+    },
+    {
       "id": "this-is-the-only-level",
       "title": "This is the Only Level",
       "folder": "This is the Only Level",
@@ -632,6 +2054,114 @@
       "featured": false
     },
     {
+      "id": "this-is-the-only-level-2",
+      "title": "This is the Only Level 2",
+      "folder": "This is the Only Level 2",
+      "type": "swf",
+      "entry": "games/This%20is%20the%20Only%20Level%202/game.swf",
+      "cover": "games/This%20is%20the%20Only%20Level%202/cover.jpg",
+      "year": 2010,
+      "genre": "Головоломка",
+      "author": "Armor Games",
+      "description": "Один уровень и десятки неожиданных правил для слона.",
+      "icon": "🐘",
+      "colors": [
+        "#90a4ae",
+        "#37474f"
+      ],
+      "featured": false
+    },
+    {
+      "id": "this-is-the-only-level-3",
+      "title": "This is the Only Level 3",
+      "folder": "This is the Only Level 3",
+      "type": "swf",
+      "entry": "games/This%20is%20the%20Only%20Level%203/game.swf",
+      "cover": "games/This%20is%20the%20Only%20Level%203/cover.jpg",
+      "year": 2011,
+      "genre": "Головоломка",
+      "author": "Armor Games",
+      "description": "Слон возвращается: очередной один и тот же уровень, но каждый раз другой.",
+      "icon": "🐘",
+      "colors": [
+        "#b0bec5",
+        "#455a64"
+      ],
+      "featured": false
+    },
+    {
+      "id": "trollface-quest",
+      "title": "Trollface Quest",
+      "folder": "Trollface Quest",
+      "type": "swf",
+      "entry": "games/Trollface%20Quest/game.swf",
+      "cover": "games/Trollface%20Quest/cover.jpg",
+      "year": 2010,
+      "genre": "Головоломка",
+      "author": "Ksters",
+      "description": "Первая часть тролль-квестов: находите неочевидные решения и не попадайтесь.",
+      "icon": "😜",
+      "colors": [
+        "#bdbdbd",
+        "#212121"
+      ],
+      "featured": false
+    },
+    {
+      "id": "truck-loader",
+      "title": "Truck Loader",
+      "folder": "Truck Loader",
+      "type": "swf",
+      "entry": "games/Truck%20Loader/game.swf",
+      "cover": "games/Truck%20Loader/cover.jpg",
+      "year": 2010,
+      "genre": "Головоломка",
+      "author": "Andrijan",
+      "description": "Управляйте маленьким погрузчиком-магнитом и загрузите все ящики в грузовик.",
+      "icon": "🚚",
+      "colors": [
+        "#ffb74d",
+        "#bf360c"
+      ],
+      "featured": false
+    },
+    {
+      "id": "truck-loader-2",
+      "title": "Truck Loader 2",
+      "folder": "Truck Loader 2",
+      "type": "swf",
+      "entry": "games/Truck%20Loader%202/game.swf",
+      "cover": "games/Truck%20Loader%202/cover.jpg",
+      "year": 2011,
+      "genre": "Головоломка",
+      "author": "Andrijan",
+      "description": "Новые уровни и механизмы для погрузчика с магнитом.",
+      "icon": "🚚",
+      "colors": [
+        "#ffcc80",
+        "#e65100"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ultimate-flash-sonic",
+      "title": "Ultimate Flash Sonic",
+      "folder": "Ultimate Flash Sonic",
+      "type": "swf",
+      "entry": "games/Ultimate%20Flash%20Sonic/game.swf",
+      "cover": "games/Ultimate%20Flash%20Sonic/cover.jpg",
+      "year": 2008,
+      "genre": "Платформер",
+      "author": "Sonic Fan Games HQ",
+      "description": "Соник в браузере: бегайте, собирайте кольца и проходите зоны.",
+      "icon": "💨",
+      "colors": [
+        "#29b6f6",
+        "#0d47a1"
+      ],
+      "featured": false
+    },
+    {
       "id": "warfare-1917",
       "title": "Warfare 1917",
       "folder": "Warfare 1917",
@@ -646,6 +2176,42 @@
       "colors": [
         "#a1887f",
         "#3e2723"
+      ],
+      "featured": false
+    },
+    {
+      "id": "whack-your-pc",
+      "title": "Whack Your PC",
+      "folder": "Whack Your PC",
+      "type": "swf",
+      "entry": "games/Whack%20Your%20PC/game.swf",
+      "cover": "games/Whack%20Your%20PC/cover.jpg",
+      "year": 2004,
+      "genre": "Песочница",
+      "author": "Bored.com",
+      "description": "Сломавшийся компьютер выводит из себя: найдите все способы отомстить.",
+      "icon": "💻",
+      "colors": [
+        "#90a4ae",
+        "#263238"
+      ],
+      "featured": false
+    },
+    {
+      "id": "zombocalypse",
+      "title": "Zombocalypse",
+      "folder": "Zombocalypse",
+      "type": "swf",
+      "entry": "games/Zombocalypse/game.swf",
+      "cover": "games/Zombocalypse/cover.jpg",
+      "year": 2009,
+      "genre": "Шутер",
+      "author": "Chaz",
+      "description": "Топ-даун шутер про зомби: отбивайтесь от волн и прокачивайте оружие.",
+      "icon": "🧟",
+      "colors": [
+        "#9ccc65",
+        "#263238"
       ],
       "featured": false
     },

@@ -1,0 +1,12 @@
+{
+  "title": "Flappy Bird",
+  "year": 2013,
+  "genre": "Аркада",
+  "author": "Dong Nguyen",
+  "description": "Он просто летит, а мы кликаем. Не задевайте трубы.",
+  "icon": "🐤",
+  "colors": [
+    "#8bc34a",
+    "#01579b"
+  ]
+}

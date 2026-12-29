@@ -1,0 +1,12 @@
+{
+  "title": "The Fancy Pants Adventure 2",
+  "year": 2008,
+  "genre": "Платформер",
+  "author": "Brad Borne",
+  "description": "Человек в штанах возвращается: больше уровней, врагов и плавных скольжений.",
+  "icon": "👖",
+  "colors": [
+    "#4fc3f7",
+    "#283593"
+  ]
+}

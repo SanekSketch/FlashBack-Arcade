@@ -1,0 +1,12 @@
+{
+  "title": "Bowman",
+  "year": 2006,
+  "genre": "Спорт",
+  "author": "Freeway Interactive",
+  "description": "Классическая стрельба из лука: рассчитайте угол и силу выстрела.",
+  "icon": "🏹",
+  "colors": [
+    "#aed581",
+    "#33691e"
+  ]
+}
