@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<style>html,body{margin:0;background:#000;height:100%;overflow:hidden} ruffle-player{width:100vw;height:100vh;display:block}</style>
+<script>
+window.RufflePlayer = window.RufflePlayer || {};
+window.RufflePlayer.config = {
+  autoplay: "auto", unmuteOverlay: "hidden", letterbox: "on", scale: "showAll",
+  quality: "medium", splashScreen: false, warnOnUnsupportedContent: false, contextMenu: "off",
+  allowScriptAccess: true, openUrlMode: "deny"
+};
+</script>
+<script src="/assets/ruffle/ruffle.js"></script>
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  var player = window.RufflePlayer.newest().createPlayer();
+  document.body.appendChild(player);
+  player.style.width = "100vw";
+  player.style.height = "100vh";
+  var m = location.search.match(/[?&]swf=([^&]+)/);
+  if (m) { var u = decodeURIComponent(m[1]); if (u.charAt(0) !== "/") u = "/" + u; player.load({ url: u, autoplay: "auto" }); }
+});
+</script>
